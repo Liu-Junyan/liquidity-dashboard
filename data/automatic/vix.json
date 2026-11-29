@@ -17679,13 +17679,13 @@
   "outcome": {
     "status": "unchanged",
     "latestObservationDate": "2026-11-26",
-    "lastAttempt": "2026-11-28T16:11:59.220931Z",
-    "lastSuccessfulCheck": "2026-11-28T16:11:59.220931Z",
+    "lastAttempt": "2026-11-29T16:17:35.121774Z",
+    "lastSuccessfulCheck": "2026-11-29T16:17:35.121774Z",
     "lastDataChange": "2026-11-27T17:28:36.743979Z"
   },
   "freshness": {
     "latestNumericDate": "2026-11-26",
-    "ageDays": 2,
+    "ageDays": 3,
     "maxAgeDays": 7,
     "status": "current"
   }
