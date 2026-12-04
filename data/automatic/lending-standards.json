@@ -311,13 +311,13 @@
   "outcome": {
     "status": "unchanged",
     "latestObservationDate": "2026-10-01",
-    "lastAttempt": "2026-12-03T09:05:03.839186Z",
-    "lastSuccessfulCheck": "2026-12-03T09:05:03.839186Z",
+    "lastAttempt": "2026-12-04T15:58:21.357521Z",
+    "lastSuccessfulCheck": "2026-12-04T15:58:21.357521Z",
     "lastDataChange": "2026-11-17T07:49:52.018793Z"
   },
   "freshness": {
     "latestNumericDate": "2026-10-01",
-    "ageDays": 63,
+    "ageDays": 64,
     "maxAgeDays": 150,
     "status": "current"
   }

@@ -3537,6 +3537,10 @@
     {
       "date": "2026-11-25",
       "value": 923563.0
+    },
+    {
+      "date": "2026-12-02",
+      "value": 944665.0
     }
   ],
   "metadata": {
@@ -3545,7 +3549,7 @@
     "frequency_short": "W",
     "seasonal_adjustment_short": "NSA",
     "observation_start": "2002-12-18",
-    "observation_end": "2026-11-25"
+    "observation_end": "2026-12-02"
   },
   "requestParameters": {
     "series_id": "WDTGAL",
@@ -3557,23 +3561,23 @@
     "limit": 100000,
     "offset": 0
   },
-  "sourceHash": "af0893a96191064429b9533eb05116973a72d569f74908ac6de214d43073570b",
+  "sourceHash": "654bc9d4333166a3dca4b038f35a2739cfeb5c54c47bbf264349b818a2a68e8c",
   "revisionSummary": {
-    "added": 0,
+    "added": 1,
     "removed": 0,
     "revised": 0
   },
   "error": null,
   "outcome": {
-    "status": "unchanged",
-    "latestObservationDate": "2026-11-25",
-    "lastAttempt": "2026-12-03T09:05:03.839186Z",
-    "lastSuccessfulCheck": "2026-12-03T09:05:03.839186Z",
-    "lastDataChange": "2026-11-28T16:11:59.220931Z"
+    "status": "updated",
+    "latestObservationDate": "2026-12-02",
+    "lastAttempt": "2026-12-04T15:58:21.357521Z",
+    "lastSuccessfulCheck": "2026-12-04T15:58:21.357521Z",
+    "lastDataChange": "2026-12-04T15:58:21.357521Z"
   },
   "freshness": {
-    "latestNumericDate": "2026-11-25",
-    "ageDays": 8,
+    "latestNumericDate": "2026-12-02",
+    "ageDays": 2,
     "maxAgeDays": 14,
     "status": "current"
   }

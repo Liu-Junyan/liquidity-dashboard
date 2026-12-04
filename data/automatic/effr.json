@@ -17661,6 +17661,14 @@
     {
       "date": "2026-12-01",
       "value": 3.89
+    },
+    {
+      "date": "2026-12-02",
+      "value": 3.89
+    },
+    {
+      "date": "2026-12-03",
+      "value": 3.89
     }
   ],
   "metadata": {
@@ -17669,7 +17677,7 @@
     "frequency_short": "D",
     "seasonal_adjustment_short": "NSA",
     "observation_start": "2000-07-03",
-    "observation_end": "2026-12-01"
+    "observation_end": "2026-12-03"
   },
   "requestParameters": {
     "series_id": "EFFR",
@@ -17681,23 +17689,23 @@
     "limit": 100000,
     "offset": 0
   },
-  "sourceHash": "850821e8ba00307f71425db522813517298e50fd6b9ed8a327442d2263dbeadf",
+  "sourceHash": "a96ed8fe3ad2b137b7bd1a96860ba665c54cb717751585b4eeea08e66fd1d3a4",
   "revisionSummary": {
-    "added": 1,
+    "added": 2,
     "removed": 0,
     "revised": 0
   },
   "error": null,
   "outcome": {
     "status": "updated",
-    "latestObservationDate": "2026-12-01",
-    "lastAttempt": "2026-12-03T09:05:03.839186Z",
-    "lastSuccessfulCheck": "2026-12-03T09:05:03.839186Z",
-    "lastDataChange": "2026-12-03T09:05:03.839186Z"
+    "latestObservationDate": "2026-12-03",
+    "lastAttempt": "2026-12-04T15:58:21.357521Z",
+    "lastSuccessfulCheck": "2026-12-04T15:58:21.357521Z",
+    "lastDataChange": "2026-12-04T15:58:21.357521Z"
   },
   "freshness": {
-    "latestNumericDate": "2026-12-01",
-    "ageDays": 2,
+    "latestNumericDate": "2026-12-03",
+    "ageDays": 1,
     "maxAgeDays": 7,
     "status": "current"
   }
