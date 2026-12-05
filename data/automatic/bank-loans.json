@@ -3452,59 +3452,59 @@
     },
     {
       "date": "2026-07-01",
-      "value": 13870.2578
+      "value": 13870.2548
     },
     {
       "date": "2026-07-08",
-      "value": 13873.3122
+      "value": 13873.3121
     },
     {
       "date": "2026-07-15",
-      "value": 13915.7217
+      "value": 13915.7223
     },
     {
       "date": "2026-07-22",
-      "value": 13910.4002
+      "value": 13910.4008
     },
     {
       "date": "2026-07-29",
-      "value": 13933.2002
+      "value": 13933.2005
     },
     {
       "date": "2026-08-05",
-      "value": 13962.252
+      "value": 13962.2501
     },
     {
       "date": "2026-08-12",
-      "value": 13991.4213
+      "value": 13991.4224
     },
     {
       "date": "2026-08-19",
-      "value": 14033.5347
+      "value": 14033.5384
     },
     {
       "date": "2026-08-26",
-      "value": 14053.6262
+      "value": 14053.6277
     },
     {
       "date": "2026-09-02",
-      "value": 14048.1411
+      "value": 14048.1421
     },
     {
       "date": "2026-09-09",
-      "value": 14087.8721
+      "value": 14087.8751
     },
     {
       "date": "2026-09-16",
-      "value": 14110.7491
+      "value": 14110.7535
     },
     {
       "date": "2026-09-23",
-      "value": 14123.6874
+      "value": 14123.6918
     },
     {
       "date": "2026-09-30",
-      "value": 14150.2548
+      "value": 14150.149
     },
     {
       "date": "2026-10-07",
@@ -3512,27 +3512,31 @@
     },
     {
       "date": "2026-10-14",
-      "value": 14207.2581
+      "value": 14207.2203
     },
     {
       "date": "2026-10-21",
-      "value": 14218.7016
+      "value": 14218.6289
     },
     {
       "date": "2026-10-28",
-      "value": 14218.2121
+      "value": 14218.1027
     },
     {
       "date": "2026-11-04",
-      "value": 14227.3447
+      "value": 14227.5357
     },
     {
       "date": "2026-11-11",
-      "value": 14265.5297
+      "value": 14265.7001
     },
     {
       "date": "2026-11-18",
-      "value": 14267.2709
+      "value": 14267.3525
+    },
+    {
+      "date": "2026-11-25",
+      "value": 14289.0001
     }
   ],
   "metadata": {
@@ -3541,7 +3545,7 @@
     "frequency_short": "W",
     "seasonal_adjustment_short": "SA",
     "observation_start": "1973-01-03",
-    "observation_end": "2026-11-18"
+    "observation_end": "2026-11-25"
   },
   "requestParameters": {
     "series_id": "TOTLL",
@@ -3553,23 +3557,23 @@
     "limit": 100000,
     "offset": 0
   },
-  "sourceHash": "56cfda2af2c8d92cd13cd9dd962ae8449b4254e45614e2a1361cce602e544c9b",
+  "sourceHash": "36ba0bc3ea535a2cbd678ea7866442da670bf52b6ffc075ab8b01058e578ba03",
   "revisionSummary": {
-    "added": 0,
+    "added": 1,
     "removed": 0,
-    "revised": 0
+    "revised": 20
   },
   "error": null,
   "outcome": {
-    "status": "unchanged",
-    "latestObservationDate": "2026-11-18",
-    "lastAttempt": "2026-12-04T15:58:21.357521Z",
-    "lastSuccessfulCheck": "2026-12-04T15:58:21.357521Z",
-    "lastDataChange": "2026-11-28T16:11:59.220931Z"
+    "status": "updated",
+    "latestObservationDate": "2026-11-25",
+    "lastAttempt": "2026-12-05T16:23:35.783168Z",
+    "lastSuccessfulCheck": "2026-12-05T16:23:35.783168Z",
+    "lastDataChange": "2026-12-05T16:23:35.783168Z"
   },
   "freshness": {
-    "latestNumericDate": "2026-11-18",
-    "ageDays": 16,
+    "latestNumericDate": "2026-11-25",
+    "ageDays": 10,
     "maxAgeDays": 21,
     "status": "current"
   }
