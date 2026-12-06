@@ -3215,13 +3215,13 @@
   "outcome": {
     "status": "unchanged",
     "latestObservationDate": "2026-12-03",
-    "lastAttempt": "2026-12-05T16:23:35.783168Z",
-    "lastSuccessfulCheck": "2026-12-05T16:23:35.783168Z",
+    "lastAttempt": "2026-12-06T16:23:52.464930Z",
+    "lastSuccessfulCheck": "2026-12-06T16:23:52.464930Z",
     "lastDataChange": "2026-12-04T15:58:21.357521Z"
   },
   "freshness": {
     "latestNumericDate": "2026-12-03",
-    "ageDays": 2,
+    "ageDays": 3,
     "maxAgeDays": 7,
     "status": "current"
   }
