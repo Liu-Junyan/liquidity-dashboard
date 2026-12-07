@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T16:24:01.833109Z",
-  "sourceInputCommit": "50dcd0ea8317d90de2daf75c45f706541a878e90",
+  "generatedAt": "2026-12-07T08:58:01.914075Z",
+  "sourceInputCommit": "daeebcb7bb591ead36977a63ee6a71fab11acdd4",
   "sourceFileHashes": {
     "data/categories.json": "41b46e91bcbdfef69a4471b6fbdd3af84d6a1aa3ad01e1c09f57d9c20f89620c",
     "data/registry.csv": "b50012137659cb3493d275c3c1ac7a8c4e4d1b63f026674c3463a7620b963d92",
@@ -179530,7 +179530,7 @@
       "lastDataChange": null
     }
   },
-  "revisionBaselineSnapshotId": "production-cae7f71d2bfaad48ac06894742744b438a2a363d57d3ba6a000ad9eb4c4c31ed",
+  "revisionBaselineSnapshotId": "production-3fb7986f2c404efd52aba19e7c0fa8061eb952d6945f5c3bf7f3429464962cf5",
   "revisionSummary": {
     "added": 0,
     "revised": 0,
@@ -179790,5 +179790,5 @@
       }
     }
   },
-  "snapshotId": "production-3fb7986f2c404efd52aba19e7c0fa8061eb952d6945f5c3bf7f3429464962cf5"
+  "snapshotId": "production-cbafbfd73e19a8aeebb4d069cbe6e100114bf4c0c42677989f9aba0a240d8be2"
 }

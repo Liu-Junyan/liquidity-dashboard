@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "mode": "refresh",
-  "baseCommit": "50dcd0ea8317d90de2daf75c45f706541a878e90",
-  "snapshotId": "production-3fb7986f2c404efd52aba19e7c0fa8061eb952d6945f5c3bf7f3429464962cf5",
+  "mode": "publish",
+  "baseCommit": "daeebcb7bb591ead36977a63ee6a71fab11acdd4",
+  "snapshotId": "production-cbafbfd73e19a8aeebb4d069cbe6e100114bf4c0c42677989f9aba0a240d8be2",
   "restoredFrom": null,
   "artifactHashes": {
     "data/automatic/bank-loans.json": "e03fabda91802470d17c939d997f57c416809c0c0c92433f158b4dda855ff485",
@@ -23,8 +23,8 @@
     "data/automatic/treasury-account.json": "e19c554e061aede1d74d83952dc3b940c803e706be488e063a39cf4b5955968a",
     "data/automatic/treasury-yield-chg.json": "eb55d3720dc394b5ee308cb39b5ed423f083139a2cb270c25728a0f59e27a064",
     "data/automatic/vix.json": "3af195be06228db820650d6dceecdd1673783a3d59e1045ed7fe1da061d5f6ef",
-    "data/snapshot/catalog.json": "877f76c959ef606bebeb7aa8f30038c9cee91c50727fa4de38aa40f23dbf4c7e",
-    "data/snapshot/manifest.json": "9fbab94d0d4cf31fa19d6caba12b537c0dd09ab7415735b1410503bb5ddd922a",
-    "data/snapshot/observations.json": "000784aebbafc1fb489730c4106fb44ba01f761ae2c098f1137bb13c2afd01ec"
+    "data/snapshot/catalog.json": "ddde80228be29e5cf3621f3813a1c360664c8ffed9ee4e1473690cc568b6cbd0",
+    "data/snapshot/manifest.json": "3332bb2ae391cb03cf3ced01ea6789f731ed605ed05c506af4d84837c5e1d0d4",
+    "data/snapshot/observations.json": "ddc087c1fa0cddd383520818b9420edfe5ddec64a55240bfdc7d58721303b523"
   }
 }
