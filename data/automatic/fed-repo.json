@@ -17677,6 +17677,10 @@
     {
       "date": "2026-12-07",
       "value": 0.008
+    },
+    {
+      "date": "2026-12-08",
+      "value": 0.106
     }
   ],
   "metadata": {
@@ -17685,7 +17689,7 @@
     "frequency_short": "D",
     "seasonal_adjustment_short": "NSA",
     "observation_start": "2000-01-03",
-    "observation_end": "2026-12-07"
+    "observation_end": "2026-12-08"
   },
   "requestParameters": {
     "series_id": "RPONTTLD",
@@ -17697,7 +17701,7 @@
     "limit": 100000,
     "offset": 0
   },
-  "sourceHash": "f1bece03e5d20d28c8e876f11704f70772dcfeec3f5335655d43b6db22d4d3fd",
+  "sourceHash": "1075b7471fc7e02410b44f12db07cabf7fea0f0f37f187574ed70397c2df203b",
   "revisionSummary": {
     "added": 1,
     "removed": 0,
@@ -17706,13 +17710,13 @@
   "error": null,
   "outcome": {
     "status": "updated",
-    "latestObservationDate": "2026-12-07",
-    "lastAttempt": "2026-12-07T20:47:52.657172Z",
-    "lastSuccessfulCheck": "2026-12-07T20:47:52.657172Z",
-    "lastDataChange": "2026-12-07T20:47:52.657172Z"
+    "latestObservationDate": "2026-12-08",
+    "lastAttempt": "2026-12-08T19:32:37.079769Z",
+    "lastSuccessfulCheck": "2026-12-08T19:32:37.079769Z",
+    "lastDataChange": "2026-12-08T19:32:37.079769Z"
   },
   "freshness": {
-    "latestNumericDate": "2026-12-07",
+    "latestNumericDate": "2026-12-08",
     "ageDays": 0,
     "maxAgeDays": 7,
     "status": "current"
