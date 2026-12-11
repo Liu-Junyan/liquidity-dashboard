@@ -222,6 +222,22 @@ try {
     handlers.hashchange();
     assert.match(node('#dialog-content').innerHTML, /data-range="all" aria-pressed="true"/);
   });
+  test('section navigation carries the latest selected range in both directions', () => {
+    const other = catalog.categories.find(category => category.id !== daily.categoryId);
+    function clickControl(selector, dataset) {
+      handlers[`${selector}:click`]({target: {closest: () => ({dataset})}});
+      handlers.hashchange();
+    }
+    handlers['#close-dialog:click']();
+    handlers.hashchange();
+    clickControl('#ranges', {range: '5y'});
+    clickControl('#categories', {category: other.id});
+    assert.equal(node('#category-title').textContent, other.name);
+    assert.match(node('#ranges').innerHTML, /data-range="5y" aria-pressed="true"/);
+    clickControl('#ranges', {range: 'ytd'});
+    clickControl('#categories', {category: daily.categoryId});
+    assert.match(node('#ranges').innerHTML, /data-range="ytd" aria-pressed="true"/);
+  });
   test('production dialogs handle single points, empty ranges and keyboard cancellation', () => {
     payload.series[daily.id] = [point('2024-02-29', 0)];
     location.hash = '#indicator=sofr-effr-spread&range=5y'; handlers.hashchange();

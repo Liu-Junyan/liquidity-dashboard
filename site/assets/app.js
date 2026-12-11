@@ -11,7 +11,6 @@ function translatePage() {
 const status = $('#status');
 const dialog = $('#indicator-dialog');
 let catalog, observations, categories, state, dialogTrigger;
-const rangesByCategory = new Map();
 const statisticsOpen = new Set();
 let renderedCategory, renderedRange, renderedIndicator;
 
@@ -115,7 +114,6 @@ function renderRoute() {
   const focusedRange = !dialog.open && document.activeElement?.dataset.range;
   const next = parseRoute(location.hash, categories, catalog.indicators);
   state = next;
-  rangesByCategory.set(state.category, state.range);
   if (state.category !== renderedCategory || state.range !== renderedRange) renderCharts();
   if (focusedRange) $(`#ranges [data-range="${state.range}"]`)?.focus();
   if (state.indicator !== renderedIndicator || state.range !== renderedRange) renderDialog();
@@ -124,7 +122,7 @@ function renderRoute() {
 
 $('#categories').addEventListener('click', event => {
   const button = event.target.closest('[data-category]');
-  if (button) navigate({category: button.dataset.category, range: rangesByCategory.get(button.dataset.category) ?? '5y', indicator: null});
+  if (button) navigate({category: button.dataset.category, indicator: null});
 });
 $('#ranges').addEventListener('click', event => {
   const button = event.target.closest('[data-range]');

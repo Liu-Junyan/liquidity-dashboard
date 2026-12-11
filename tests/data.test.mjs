@@ -81,7 +81,7 @@ test('deep links and malformed hashes resolve to safe valid state', () => {
   const categories = [{id:'category-1'},{id:'category-2'}];
   const indicators = [{id:'visible-indicator',categoryId:'category-2'}];
   const parse = hash => parseRoute(hash, categories, indicators);
-  assert.deepEqual(parse(''), {category:'category-1',range:'5y',indicator:null});
+  assert.deepEqual(parse(''), {category:'category-1',range:'1y',indicator:null});
   assert.deepEqual(parse('#category=invalid&range=bad&indicator=bad'), parse(''));
   assert.deepEqual(parse('#indicator=visible-indicator&range=1y'), {category:'category-2',range:'1y',indicator:'visible-indicator'});
   assert.equal(parse('#indicator=removed-indicator').indicator, null);

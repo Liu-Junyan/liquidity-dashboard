@@ -82,7 +82,7 @@ export function parseRoute(hash, categories, indicators) {
   const params = new URLSearchParams(hash.replace(/^#/, ''));
   const indicator = indicators.find(item => item.id === params.get('indicator'));
   const category = indicator?.categoryId ?? (categories.some(item => item.id === params.get('category')) ? params.get('category') : (indicators.find(item => item.availability === 'numeric')?.categoryId ?? categories[0].id));
-  const range = ['ytd', '1y', '5y', 'all'].includes(params.get('range')) ? params.get('range') : '5y';
+  const range = ['ytd', '1y', '5y', 'all'].includes(params.get('range')) ? params.get('range') : '1y';
   return { category, range, indicator: indicator?.id ?? null };
 }
 export const frequencyLabel = frequency => ({daily: '每日', weekly: '每周', monthly: '每月', quarterly: '每季度', annual: '每年', irregular: '不定期'})[frequency] ?? '待确认';
