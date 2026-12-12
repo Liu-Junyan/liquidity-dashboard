@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T00:32:00.103342Z",
-  "sourceInputCommit": "2eb63535040182374eca7bb716621e9ba6359e77",
+  "generatedAt": "2026-12-12T11:56:56.853823Z",
+  "sourceInputCommit": "8d69ad2186388c421f0c3a0ac60e510ae759e3eb",
   "sourceFileHashes": {
     "data/categories.json": "41b46e91bcbdfef69a4471b6fbdd3af84d6a1aa3ad01e1c09f57d9c20f89620c",
     "data/registry.csv": "b50012137659cb3493d275c3c1ac7a8c4e4d1b63f026674c3463a7620b963d92",
@@ -11,7 +11,7 @@
     "scripts/assets.py": "f7a16d925aa2bd22e58cfb8f57fd813207a005e67fa7e88fd1463aba54b3dc7a",
     "scripts/build.py": "9d9f4144db9bc07c26e3cc0a163cc8bed19b046897faef9e910d470decc80c6b",
     "scripts/catalog.py": "6f64dd9ff4573b4555bbf3a56a3b1f0a0bce9bbb343949be629be5d4e532cd05",
-    "scripts/check.py": "dd908301f9d2b90f1d5827f3ff59baefcacff7c2289ad85c6c4464046a81deef",
+    "scripts/check.py": "ded9c409ee5ef4849f956e69644b961fe2c9ecef4319c508614fc251fda2267a",
     "scripts/collect.py": "3dff88f223e641b90e2d1a2b447f407a5f36f9e9c02921b93eee61560d12e8ec",
     "scripts/contracts.py": "9264d5741007505c3525c3c51783cd40990b60d0f827a6b1278cc4bdfc9b9789",
     "scripts/derive.py": "2bc2416935204e513af5e6838353b73bec32cbacb304c07b1c65e7da7fec7d57",
@@ -23,34 +23,34 @@
     "scripts/policies.py": "89584ffae062dde145593838628ce566d8d8145535b6bf7b52382f413f577b46",
     "scripts/providers/__init__.py": "78e5397c274726362e57c18eeda036d2a7a90ff8221cf8cb407b6df93f17c4c5",
     "scripts/providers/fred.py": "58fb3454a7ba40c1ab75c95ba7b1c31f10047a02c9e5731439ff8ff137dfd92e",
-    "scripts/publish.py": "8b072901236863511e18dd1d48b5a4c6993b522d61de69d30f1c0eead6dc2824",
+    "scripts/publish.py": "1e2ff9303c03c354ec1a80dd41ca9351c549e4471c4dde651a90b83d556df04d",
     "scripts/registry.py": "cb598e9e3222f62a25c0d328e5c4a1142b3f32f8e69131804aa7de01885b7e29",
-    "scripts/release.py": "f20d55cea165f690dc83ab6849fef25f4a786fb1ff464e851d0498d305f2dd4b"
+    "scripts/release.py": "1cf00fb876cdc7651d990dfd2f3904bda0a5ae5a9cb67244883d087fe7a5eb1d"
   },
   "modifiedSourceFiles": [],
   "policyVersion": "8",
   "inputHashes": {
     "bank-loans": "7e527bd10722d8583587d47ffb400f06c686b3ebe67f44d3f21ae535be48d36f",
     "bank-total-assets": "94acb1de0f1eb113dcc66e17f174558c96164401c668759609cc88ba1d040d44",
-    "bond-issuance": "be3b5905669341dba26c0b0ff70f97f67049feeb817223cec4f45969b444f237",
-    "corporate-bond-issuance": "a67d94ceda4e9fc57f382f86dedb8ff5a9fc05c1c0d01cec01fee6fbc0705e36",
+    "bond-issuance": "cc7c53570d67c32de1d4de82dd7d24d26fb606f80e881c96e716c1b0be7d85ee",
+    "corporate-bond-issuance": "8193b4e43033a9ad7da2a426a8e09116065aba4f6588fa8217f5548571810e65",
     "credit-spreads-hy": "b34672e85c8fc716994f87fe651c3e2d55bdba6d7a0297973bd351f0bf5d15a0",
     "credit-spreads-ig": "df83b9fb5d896554d674198230b995d837eec84f97a0b066a211b87f349e80da",
     "discount-window": "a150e031fe67e097dda57c46fbff8d7b8755ac396405e27720d66f1903144bc1",
-    "dollar-index": "5c9d36e502c7ba38df7083e74d515e6b6c2cdabbfb437c7be38059c48af86010",
+    "dollar-index": "3945c5e456f7be160fe7f0ecd942bf11a5dd55e40d276fb59e65296c10eb0125",
     "effr": "7d446b05364a330f8e9637dc01f110a1b0c7a785e9068e3fb97168c4dc64d6d9",
     "fed-assets": "43fa85805268dcb719a8a5379f01f400fc7b6995afab6504c7191eee522b0658",
     "fed-repo": "e1aa614f93b95d6a4341bba211ded004c2ca290a557c0a32c7049412ec29bd18",
     "fima-repo": "85b11a83f0627ecf881615f3f570d4ad65d1c4cdf819bb34756ae325eca17c36",
     "lending-standards": "226bce049a52e917c76ac945a399ef8004b2babd623e03f6a316a1a0f5fdfaa4",
-    "move": "2a858cc5ea4d18557f57dd1df9f6289c0f4b9f6105e32f78b55be3d99e46e863",
+    "move": "95ca448df9d70b9719affbea9f8b0c9a52cc6c1e07104deb7e70b91a7a42268f",
     "reserve-balances": "ad398f719878ec7b07925aaf62f97d54c55058f19ebec146094131e4df7ac47b",
     "reverse-repo": "f3f3f8f32ffb4cebcadaaacd717c3b73d77f5ff85658d1a45e44820abc98702b",
     "sofr": "47609aab7e101c6c100dd00e25a5c7c7fbe2e4c73254d1dde01acf7ecc07fe68",
     "sofr99": "01a03f51ccbeb3f12336834a7fedffe921649df94024057d158109bbef322f07",
     "swap-line": "b22648b82b93fcf2a964150d004a7f21c06bf02da63063f3f0e56c8b1d96db90",
     "treasury-account": "3c65674d46a04174d586d356da56b9b1494df933daedcebcb868fb74e8857151",
-    "treasury-bond-issuance": "d6a52169db8048f4fd1305735453f9f0568980edd5f274f3048e6d4b23ecec0c",
+    "treasury-bond-issuance": "02bd2eabdc4d3f3085298288ddf56707897690339495fb934107868b8641e033",
     "treasury-yield-chg": "9bbb2479f1b7f8639c7ada0fa5e3413a233e21234c96d09df98174f67328c7d1",
     "vix": "844e4bb5f5b135fef9ce93360431fcd127f91157631f6ded0a5531464b2ea9db"
   },
@@ -7846,43 +7846,47 @@
       },
       {
         "date": "2026-01-31",
-        "value": 844.964619
+        "value": 851.216619
       },
       {
         "date": "2026-02-28",
-        "value": 1102.410673
+        "value": 1107.763673
       },
       {
         "date": "2026-03-31",
-        "value": 1299.169181
+        "value": 1306.255181
       },
       {
         "date": "2026-04-30",
-        "value": 1070.279703
+        "value": 1077.004703
       },
       {
         "date": "2026-05-31",
-        "value": 820.498878
+        "value": 827.436878
       },
       {
         "date": "2026-06-30",
-        "value": 1327.666494
+        "value": 1334.718674
       },
       {
         "date": "2026-07-31",
-        "value": 981.292259
+        "value": 988.107259
       },
       {
         "date": "2026-08-31",
-        "value": 1033.477945
+        "value": 1041.551945
       },
       {
         "date": "2026-09-30",
-        "value": 1059.326194
+        "value": 1066.128831
       },
       {
         "date": "2026-10-31",
-        "value": 773.423182
+        "value": 778.717785
+      },
+      {
+        "date": "2026-11-30",
+        "value": 1212.463516
       }
     ],
     "corporate-bond-issuance": [
@@ -8636,7 +8640,7 @@
       },
       {
         "date": "2026-08-31",
-        "value": 219.61955
+        "value": 220.96955
       },
       {
         "date": "2026-09-30",
@@ -8644,7 +8648,11 @@
       },
       {
         "date": "2026-10-31",
-        "value": 139.83131
+        "value": 142.53131
+      },
+      {
+        "date": "2026-11-30",
+        "value": 228.87796
       }
     ],
     "credit-spreads-hy": [
@@ -36157,6 +36165,38 @@
       {
         "date": "2026-11-24",
         "value": 103.8241
+      },
+      {
+        "date": "2026-11-25",
+        "value": 103.701
+      },
+      {
+        "date": "2026-11-26",
+        "value": 103.7857
+      },
+      {
+        "date": "2026-11-27",
+        "value": 104.0378
+      },
+      {
+        "date": "2026-11-30",
+        "value": 104.4323
+      },
+      {
+        "date": "2026-12-01",
+        "value": 104.7378
+      },
+      {
+        "date": "2026-12-02",
+        "value": 104.8439
+      },
+      {
+        "date": "2026-12-03",
+        "value": 105.0374
+      },
+      {
+        "date": "2026-12-04",
+        "value": 104.9478
       }
     ],
     "effr": [
@@ -96493,6 +96533,38 @@
       {
         "date": "2026-11-24",
         "value": 98.84
+      },
+      {
+        "date": "2026-11-25",
+        "value": 97.54
+      },
+      {
+        "date": "2026-11-26",
+        "value": null
+      },
+      {
+        "date": "2026-11-27",
+        "value": 95.3
+      },
+      {
+        "date": "2026-11-30",
+        "value": 94.37
+      },
+      {
+        "date": "2026-12-01",
+        "value": 90.55
+      },
+      {
+        "date": "2026-12-02",
+        "value": 89.43
+      },
+      {
+        "date": "2026-12-03",
+        "value": 92.72
+      },
+      {
+        "date": "2026-12-04",
+        "value": 90.43
       }
     ],
     "reserve-balances": [
@@ -143703,6 +143775,10 @@
       {
         "date": "2026-10-31",
         "value": 160.826448
+      },
+      {
+        "date": "2026-11-30",
+        "value": 655.496372
       }
     ],
     "treasury-yield-chg": [
@@ -179117,7 +179193,7 @@
       "sourceUnit": "Billions",
       "normalizedUnit": "Billions",
       "sourceReference": "data/sources/wind/Wind-data.xlsx; sheet bond-issuance; column bond-issuance; Wind EDB G1132499; SIFMA US Fixed Income Securities Statistics",
-      "sourceHash": "be3b5905669341dba26c0b0ff70f97f67049feeb817223cec4f45969b444f237",
+      "sourceHash": "cc7c53570d67c32de1d4de82dd7d24d26fb606f80e881c96e716c1b0be7d85ee",
       "requestParameters": {},
       "transformation": "lin"
     },
@@ -179127,7 +179203,7 @@
       "sourceUnit": "Billions",
       "normalizedUnit": "Billions",
       "sourceReference": "data/sources/wind/Wind-data.xlsx; sheet bond-issuance; column corporate-bond-issuance; Wind EDB G1132496; SIFMA US Fixed Income Securities Statistics",
-      "sourceHash": "a67d94ceda4e9fc57f382f86dedb8ff5a9fc05c1c0d01cec01fee6fbc0705e36",
+      "sourceHash": "8193b4e43033a9ad7da2a426a8e09116065aba4f6588fa8217f5548571810e65",
       "requestParameters": {},
       "transformation": "lin"
     },
@@ -179197,7 +179273,7 @@
       "sourceUnit": "none",
       "normalizedUnit": "none",
       "sourceReference": "data/sources/wind/Wind-data.xlsx; sheet market; column USDX",
-      "sourceHash": "5c9d36e502c7ba38df7083e74d515e6b6c2cdabbfb437c7be38059c48af86010",
+      "sourceHash": "3945c5e456f7be160fe7f0ecd942bf11a5dd55e40d276fb59e65296c10eb0125",
       "requestParameters": {},
       "transformation": "lin"
     },
@@ -179307,7 +179383,7 @@
       "sourceUnit": "none",
       "normalizedUnit": "none",
       "sourceReference": "data/sources/wind/Wind-data.xlsx; sheet market; column MOVE",
-      "sourceHash": "2a858cc5ea4d18557f57dd1df9f6289c0f4b9f6105e32f78b55be3d99e46e863",
+      "sourceHash": "95ca448df9d70b9719affbea9f8b0c9a52cc6c1e07104deb7e70b91a7a42268f",
       "requestParameters": {},
       "transformation": "lin"
     },
@@ -179437,7 +179513,7 @@
       "sourceUnit": "Billions",
       "normalizedUnit": "Billions",
       "sourceReference": "data/sources/wind/Wind-data.xlsx; sheet bond-issuance; column treasury-bond-issuance; Wind EDB G1132494; SIFMA US Fixed Income Securities Statistics",
-      "sourceHash": "d6a52169db8048f4fd1305735453f9f0568980edd5f274f3048e6d4b23ecec0c",
+      "sourceHash": "02bd2eabdc4d3f3085298288ddf56707897690339495fb934107868b8641e033",
       "requestParameters": {},
       "transformation": "lin"
     },
@@ -179535,14 +179611,14 @@
     },
     "bond-issuance": {
       "status": "imported",
-      "latestObservationDate": "2026-10-31",
+      "latestObservationDate": "2026-11-30",
       "lastAttempt": null,
       "lastSuccessfulCheck": null,
       "lastDataChange": null
     },
     "corporate-bond-issuance": {
       "status": "imported",
-      "latestObservationDate": "2026-10-31",
+      "latestObservationDate": "2026-11-30",
       "lastAttempt": null,
       "lastSuccessfulCheck": null,
       "lastDataChange": null
@@ -179570,7 +179646,7 @@
     },
     "dollar-index": {
       "status": "imported",
-      "latestObservationDate": "2026-11-24",
+      "latestObservationDate": "2026-12-04",
       "lastAttempt": null,
       "lastSuccessfulCheck": null,
       "lastDataChange": null
@@ -179612,7 +179688,7 @@
     },
     "move": {
       "status": "imported",
-      "latestObservationDate": "2026-11-24",
+      "latestObservationDate": "2026-12-04",
       "lastAttempt": null,
       "lastSuccessfulCheck": null,
       "lastDataChange": null
@@ -179661,7 +179737,7 @@
     },
     "treasury-bond-issuance": {
       "status": "imported",
-      "latestObservationDate": "2026-10-31",
+      "latestObservationDate": "2026-11-30",
       "lastAttempt": null,
       "lastSuccessfulCheck": null,
       "lastDataChange": null
@@ -179702,11 +179778,11 @@
       "lastDataChange": null
     }
   },
-  "revisionBaselineSnapshotId": "production-abb771dcb3dda340284117282f32814b7acad3e073e1d15973ad20a97f787bf6",
+  "revisionBaselineSnapshotId": "production-bee5e0b590b7db9bd986fe679d3d119b8730a14037af4bcf86f377bbd6398cc2",
   "revisionSummary": {
-    "added": 11,
-    "revised": 42,
-    "removed": 2
+    "added": 19,
+    "revised": 12,
+    "removed": 0
   },
   "diagnostics": {
     "bank-loans": {
@@ -179962,5 +180038,5 @@
       }
     }
   },
-  "snapshotId": "production-bee5e0b590b7db9bd986fe679d3d119b8730a14037af4bcf86f377bbd6398cc2"
+  "snapshotId": "production-ed2612eaed610e0c06ed440e3bbf687a2a7171fd71b1f201e89a93241a9aa068"
 }
