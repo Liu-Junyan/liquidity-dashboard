@@ -9,7 +9,10 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import patch
 
+from openpyxl import Workbook
+
 from scripts import publish, release
+from scripts.export_wind_issuance import SERIES, export_workbook
 from scripts.collect import refresh
 from scripts.import_manual import git
 from scripts.registry import ROOT
@@ -36,10 +39,10 @@ class PublicationTests(unittest.TestCase):
         (self.repo / 'data').mkdir()
         for name in ('registry.csv', 'categories.json', 'source-reviews.json'):
             shutil.copyfile(ROOT / 'data' / name, self.repo / 'data' / name)
-        manual = self.repo / 'data/manual'
-        shutil.copytree(ROOT / 'data/manual', manual, ignore=shutil.ignore_patterns('bond-issuance.csv'))
-        # Seed the test repository before its first input commit so correction audits use a fixed history.
-        (manual / 'bond-issuance.csv').write_text('date,value\n2020-01-31,10\n')
+        self.workbook = self.repo / 'data/sources/wind/Wind-data.xlsx'
+        self.workbook.parent.mkdir(parents=True)
+        self.save_wind()
+        export_workbook(self.workbook, self.repo / 'data/manual', registry_path=self.repo / 'data/registry.csv')
         (self.repo / '.gitignore').write_text('dist/\n__pycache__/\n.env\n')
         git(self.repo, 'init', '-b', 'main')
         git(self.repo, 'config', 'user.name', 'Release test')
@@ -51,6 +54,23 @@ class PublicationTests(unittest.TestCase):
         git(self.directory, 'init', '--bare', str(self.remote))
         git(self.repo, 'remote', 'add', 'origin', str(self.remote))
         git(self.repo, 'push', 'origin', 'main')
+
+    def save_wind(self, *, total=10, move=90, append=False):
+        book = Workbook()
+        sheet = book.active
+        sheet.title = 'bond-issuance'
+        sheet.append([None, 'Billions $'])
+        sheet.append(['date', *SERIES])
+        sheet.append(['2020-01-31', total, 3, 4])
+        market = book.create_sheet('market')
+        market.append([None])
+        market.append(['date', 'USDX', 'MOVE'])
+        market.append(['2020-01-30', 99, move])
+        if append:
+            sheet.append(['2020-02-29', 11, 5, 6])
+            market.append(['2020-01-31', 100, '#N/A'])
+        book.save(self.workbook)
+        book.close()
 
     def commit(self, message):
         git(self.repo, 'add', '.')
@@ -267,55 +287,54 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(before, self.current())
         self.assertEqual((self.repo / 'dist/previous').read_text(), 'Keep')
 
-    def test_manual_addition_and_correction_publish_offline_but_unaudited_edit_blocks(self):
-        path = self.repo / 'data/manual/bond-issuance.csv'
-        month_end = '2020-02-29'
-        original = path.read_text()
-        path.write_text(original + f'{month_end},1\n')
-        self.commit('Add manual observation')
+    def test_workbook_only_push_syncs_all_exports_and_audits_revisions(self):
+        self.publish()
+        self.sync()
+        self.save_wind(total=12, move=91, append=True)
+        self.commit('Only update the saved Wind workbook')
         git(self.repo, 'push', 'origin', 'main')
-        with patch.dict('os.environ', {'FRED_API_KEY': ''}):
-            self.assertTrue(self.publish()['deploy'])
-            self.sync()
-            self.assertEqual(json.loads((self.repo / 'dist/data/observations.json').read_text())
-                             ['series']['bond-issuance'][-1]['value'], 1)
-            path.write_text(original + f'{month_end},2\n')
-            self.commit(f'Correct manual input\n\nManual-Reason: bond-issuance {month_end}: source revision')
-            git(self.repo, 'push', 'origin', 'main')
-            self.assertTrue(self.publish()['deploy'])
-            self.sync()
-            self.assertEqual(json.loads((self.repo / 'dist/data/observations.json').read_text())
-                             ['series']['bond-issuance'][-1]['value'], 2)
-            path.write_text(original)
-            self.commit(f'Remove erroneous month\n\nManual-Reason: bond-issuance {month_end}: '
-                        'source withdrew preliminary observation')
-            git(self.repo, 'push', 'origin', 'main')
-            self.assertTrue(self.publish()['deploy'])
-            self.sync()
-            self.assertEqual(json.loads((self.repo / 'dist/data/observations.json').read_text())
-                             ['series']['bond-issuance'], [{'date': '2020-01-31', 'value': 10}])
-            path.write_text(original + f'{month_end},2\n')
-            self.commit('Restore month as a new observation')
-            git(self.repo, 'push', 'origin', 'main')
-            self.assertTrue(self.publish()['deploy'])
-            self.sync()
-            before = (self.repo / 'dist/data/manifest.json').read_bytes()
-            path.write_text(original + f'{month_end},3\n')
-            invalid = self.commit('Undocumented correction')
-            git(self.repo, 'push', 'origin', 'main')
-            with self.assertRaises(subprocess.CalledProcessError):
-                self.publish()
+        result = self.publish()
+        self.assertTrue(result['deploy'])
+        self.sync()
+        data = json.loads((self.repo / 'dist/data/observations.json').read_text())['series']
+        for key, value in zip((*SERIES, 'dollar-index', 'move'), (11, 5, 6, 100, None)):
+            self.assertEqual(data[key][-1]['value'], value)
+            self.assertEqual(data[key][-1]['date'], '2020-02-29' if key in SERIES else '2020-01-31')
+        self.assertEqual(data['move'][0]['value'], 91)
+        self.assertEqual(data['bond-issuance'][0]['value'], 12)
+        self.assertIn('5 added, 2 revised, 0 removed', result['summary'])
+        self.assertEqual(release.import_manual(self.repo)['revisionSummary']['revised'], 2)
+        self.assertEqual(self.publish()['artifact'], result['artifact'])
+
+        # A partial workbook must not silently erase previously published history.
+        self.save_wind()
+        tip = self.commit('Incomplete workbook')
+        git(self.repo, 'push', 'origin', 'main')
+        with self.assertRaises(subprocess.CalledProcessError):
+            self.publish()
+        self.assertEqual(self.current(), tip)
+
+    def test_sync_does_not_hide_unaudited_manual_correction(self):
+        path = self.repo / 'data/manual/bond-issuance.csv'
+        path.write_text('date,value\n2020-01-31,9\n')
+        invalid = self.commit('Undocumented correction')
+        git(self.repo, 'push', 'origin', 'main')
+        with self.assertRaises(subprocess.CalledProcessError):
+            self.publish()
         self.assertEqual(self.current(), invalid)
-        self.assertEqual((self.repo / 'dist/data/manifest.json').read_bytes(), before)
 
     def test_data_pr_merge_publishes_without_another_generated_commit(self):
+        self.save_wind(total=11)
+        self.commit('Wind correction')
+        git(self.repo, 'push', 'origin', 'main')
         prs = []
         result = self.publish(delivery='pull-request', open_pr=lambda *args: prs.append(args) or 'test-pr')
         self.assertFalse(result['deploy'])
         self.assertFalse((self.repo / 'dist').exists())
         candidate = prs[0][0]
         git(self.repo, 'fetch', 'origin', candidate)
-        git(self.repo, 'merge', '--no-ff', '-m', 'Merge data update', 'FETCH_HEAD')
+        self.assertIn('Manual-Reason: bond-issuance', prs[0][3])
+        git(self.repo, 'merge', '--no-ff', '-m', 'Merge data update', '-m', prs[0][3], 'FETCH_HEAD')
         merged = git(self.repo, 'rev-parse', 'HEAD').strip()
         git(self.repo, 'push', 'origin', 'main')
         adopted = self.publish(delivery='pull-request', open_pr=lambda *args: self.fail('Recursive PR'))

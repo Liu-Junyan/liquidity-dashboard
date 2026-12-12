@@ -20,7 +20,9 @@ def check(repo=ROOT, *, snapshot=None):
     try:
         run(sys.executable, 'scripts/registry.py')
         run(sys.executable, 'scripts/policies.py', '--check-activation')
-        if snapshot is not None:  # Fresh assembly runs the full manual audit itself.
+        if snapshot is None:
+            run(sys.executable, 'scripts/export_wind_issuance.py', '--check')
+        else:  # Fresh assembly runs the full manual audit itself.
             run(sys.executable, 'scripts/import_manual.py')
         run(sys.executable, '-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_*.py')
         run(sys.executable, 'scripts/build.py', '--mode', 'demo')

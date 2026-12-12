@@ -21,7 +21,14 @@ Set `FRED_API_KEY` in the environment or the ignored local `.env`. Run `python3 
 ## Update Wind and SIFMA
 
 1. Pull the latest workbook, refresh it in Excel with Wind, preserve missing values as blanks, then save and close it. The versioned source is [Wind-data.xlsx](../data/sources/wind/Wind-data.xlsx). On `bond-issuance`, B1 is `Billions $`, row 2 contains the three registry IDs, and column A contains month-end dates. On `market`, row 2 contains `MOVE` and `USDX` alongside the date column. A market value of Excel `#N/A` exports as blank.
-2. Run the following commands. The first validates the cached workbook values. The second exports all five CSVs. Check the date ranges, values, and changes against the workbook. CSVs have exactly `date,value`, with sorted unique ISO dates and finite source-scale values. Blank and zero have distinct meanings.
+2. Commit and push the saved workbook to `main`. Both `publish` and `refresh` export all five CSVs from Excel’s saved values and record any revisions before assembly. Actions cannot refresh the Wind connection itself. A normal workbook update needs no local CSV export or correction message.
+3. After deployment, pull the generated commits and check the latest dates on Pages. If a data PR is required, use a merge commit and copy any `Manual-Reason` lines from its description into the merge message.
+
+### Intentional removals or manual CSV review
+
+Publication stops if the workbook drops existing dates. Check for an incomplete Excel refresh first. For intentional removals or to preview a change locally before publication, use the following procedure. Keep the workbook and CSVs aligned because the next publication reads the workbook again.
+
+1. Run the following commands. The first validates the cached workbook values. The second exports all five CSVs. Check the date ranges, values, and changes against the workbook. CSVs have exactly `date,value`, with sorted unique ISO dates and finite source-scale values. Blank and zero have distinct meanings.
 
    ```sh
    python3 scripts/export_wind_issuance.py --check
@@ -29,7 +36,7 @@ Set `FRED_API_KEY` in the environment or the ignored local `.env`. Run `python3 
    git diff -- data/manual/
    ```
 
-3. Prepare the commit message in a file such as `/tmp/manual-commit.txt`. New dates need only a normal commit message. For corrections, nulling, or removals, include a reason covering each affected date. For example:
+2. Prepare the commit message in a file such as `/tmp/manual-commit.txt`. New dates need only a normal commit message. For corrections, nulling, or removals, include a reason covering each affected date. For example:
 
    ```text
    Refresh Wind issuance histories
@@ -39,7 +46,7 @@ Set `FRED_API_KEY` in the environment or the ignored local `.env`. Run `python3 
 
    Use `YYYY-MM-DD..YYYY-MM-DD` for an inclusive range. The audit requires full Git history. If a shallow checkout fails the baseline check, fetch its history with `git fetch --unshallow`. The audit compares each commit with its first parent. Preserve applicable reason lines in merge or squash messages.
 
-4. Validate the working tree, stage the workbook and exports together, and commit with the same message. Then assemble and preview from the committed inputs.
+3. Validate the working tree, stage the workbook and exports together, and commit with the same message. Then assemble and preview from the committed inputs.
 
    ```sh
    python3 scripts/import_manual.py --working-tree --message-file /tmp/manual-commit.txt
@@ -48,7 +55,7 @@ Set `FRED_API_KEY` in the environment or the ignored local `.env`. Run `python3 
    python3 scripts/check.py
    ```
 
-5. Inspect the edited date and value in `dist/data/observations.json` under `series[<indicator-id>]`. For a new numeric observation, also verify the chart’s latest date and value. Push the input commit through the usual default-branch workflow. After deployment, check the same observation in the Pages copy of `data/observations.json` and match its snapshot ID to `data/release.json`.
+4. Inspect the edited date and value in `dist/data/observations.json` under `series[<indicator-id>]`. For a new numeric observation, also verify the chart’s latest date and value. Push the input commit through the usual default-branch workflow. After deployment, check the same observation in the Pages copy of `data/observations.json` and match its snapshot ID to `data/release.json`.
 
 ## Publish and verify
 
@@ -57,8 +64,8 @@ Select **GitHub Actions** as the Pages source and configure the repository secre
 | Trigger or mode | What happens |
 | --- | --- |
 | Pull request | Runs offline checks on the PR head. |
-| Push to `main` or manual `publish` | Uses saved inputs. Suitable for manual CSV or frontend changes and deployment retries. |
-| Daily schedule or manual `refresh` | Collects FRED and publishes. Scheduled for 07:17 UTC (15:17 Asia/Shanghai). The run may start later. |
+| Push to `main` or manual `publish` | Exports Wind and uses saved FRED inputs. Suitable for workbook or frontend changes and deployment retries. |
+| Daily schedule or manual `refresh` | Exports Wind, collects FRED and publishes. Scheduled for 07:17 UTC (15:17 Asia/Shanghai). The run may start later. |
 | Manual `rollback` | Rebuilds the selected artifact commit with its historical frontend and snapshot, then deploys it to Pages. |
 
 All releases share one publication lock. For `publish` and `refresh`, the job starts from the latest default branch. It retries assembly when the branch advances, fast-forwards the artifact commit, and skips deployment if a newer commit supersedes the candidate before the final check. `DATA_UPDATE_DELIVERY` selects `direct` (push required), `pull-request` (merge the data PR to deploy), or the default `auto` (try a direct push, then a PR if the push fails and the branch head is unchanged). PR creation requires the repository’s Actions permission to create pull requests. Check branch rules before changing delivery.

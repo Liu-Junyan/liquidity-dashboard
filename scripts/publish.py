@@ -42,7 +42,7 @@ def verify_candidate(repo):
     run(repo, sys.executable, 'scripts/check.py', '--snapshot', str(repo / 'data/snapshot'), env=env)
 
 
-def create_data_pr(branch, base, artifact):
+def create_data_pr(branch, base, artifact, reasons=""):
     repository = os.environ.get('GITHUB_REPOSITORY', '')
     require(repository and len(repository.split('/')) == 2, 'GITHUB_REPOSITORY is required for data PRs')
     token = os.environ.get('GH_TOKEN') or os.environ.get('GITHUB_TOKEN')
@@ -53,6 +53,9 @@ def create_data_pr(branch, base, artifact):
                     'Merge this PR to publish from the default branch. Concurrent source or manual '
                     'changes cause reassembly before deployment.\n\n'
                     'GitHub may require approval to run checks on PRs created with GITHUB_TOKEN.'}
+    if reasons:
+        body['body'] += ('\n\nUse a merge commit and include these lines in its message for the Wind audit.\n'
+                         f'```text\n{reasons}\n```')
     request = Request(f'https://api.github.com/repos/{repository}/pulls',
                       data=json.dumps(body).encode(), method='POST',
                       headers={'Authorization': f'Bearer {token}', 'Accept': 'application/vnd.github+json',
@@ -150,7 +153,7 @@ def publish(repo=ROOT, *, branch='main', mode='publish', rollback=None, delivery
             git(repo, 'worktree', 'add', '--detach', str(work), base)
             try:
                 # Fresh processes load the latest source and policies on every retry.
-                run(work, sys.executable, 'scripts/release.py', 'prepare', '--mode', mode)
+                run(work, sys.executable, 'scripts/release.py', 'prepare', '--mode', mode, '--sync-wind')
                 record = json.loads((work / RECORD).read_text())
                 verify(work)
                 changed = git(work, 'diff', '--name-only').splitlines()
@@ -184,7 +187,9 @@ def publish(repo=ROOT, *, branch='main', mode='publish', rollback=None, delivery
                         candidate_branch = f'automation/data-{artifact[:16]}'
                         git(work, 'push', 'origin', f'{artifact}:refs/heads/{candidate_branch}')
                         print(f'Data update branch pushed: {candidate_branch}', flush=True)
-                        pr = open_pr(candidate_branch, branch, artifact)
+                        reasons = git(work, 'log', '--format=%B', f'{base}..{artifact}').splitlines()
+                        trailers = '\n'.join(line for line in reasons if line.startswith('Manual-Reason:'))
+                        pr = open_pr(candidate_branch, branch, artifact, trailers)
                         report = summary(work, record, artifact, f'Awaiting merge: {pr}')
                         return {'deploy': False, 'artifact': artifact, 'summary': report, 'pr': pr}
                 if remote_head(repo, branch) != artifact:

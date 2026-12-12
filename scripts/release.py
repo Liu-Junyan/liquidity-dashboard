@@ -14,7 +14,7 @@ from scripts.artifacts import RECORD, promote_snapshot
 from scripts.assemble import assemble, validate_assembled_snapshot
 from scripts.collect import refresh, load_api_key
 from scripts.contracts import require
-from scripts.import_manual import git, import_manual
+from scripts.import_manual import git, import_manual, parse_csv, revision_changes
 from scripts.policies import ACTIVE_SERIES, POLICIES
 from scripts.providers.fred import FredClient
 from scripts.registry import ROOT
@@ -31,6 +31,36 @@ PUBLIC_FILES = {
 
 def generated(path):
     return any(path == name or path.startswith(name + '/') for name in GENERATED)
+
+
+def sync_wind(repo):
+    """Commit workbook exports in the disposable checkout before the manual audit."""
+    from scripts.export_wind_issuance import export_workbook
+
+    require(not git(repo, 'status', '--porcelain').strip(), 'Wind sync requires a clean checkout')
+    directory = repo / 'data/manual'
+    source = repo / 'data/sources/wind/Wind-data.xlsx'
+    require(not source.is_symlink() and not directory.is_symlink(), 'Invalid Wind paths')
+    series = export_workbook(source, directory, registry_path=repo / 'data/registry.csv')
+    paths, reasons = [], []
+    for key, rows in series.items():
+        name = f'data/manual/{key}.csv'
+        previous = parse_csv(git(repo, 'show', f'HEAD:{name}'), name)
+        changes = revision_changes({key: previous}, {key: dict(rows)})[key]
+        require(not changes['removed'], f'{key}: Wind export would remove dates. Review the workbook '
+                'and commit intentional removals with a Manual-Reason.')
+        revised = changes['revised']
+        if revised:
+            reasons.append(f'Manual-Reason: {key} {revised[0]}..{revised[-1]}: '
+                           'Updated saved values from Wind-data.xlsx')
+        paths.append(name)
+    git(repo, 'add', '--', *paths)
+    if git(repo, 'diff', '--cached', '--name-only').strip():
+        message = 'data: sync saved Wind workbook\n\n' + '\n'.join(reasons)
+        git(repo, '-c', 'user.name=github-actions[bot]', '-c',
+            'user.email=41898282+github-actions[bot]@users.noreply.github.com',
+            'commit', '-m', message)
+        print('Committed updated Wind exports in the publication checkout.')
 
 
 def read_snapshot(repo):
@@ -185,9 +215,14 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', choices=('prepare', 'stamp'))
     parser.add_argument('--mode', choices=('publish', 'refresh'), default='publish')
+    parser.add_argument('--sync-wind', action='store_true', help='Sync CSVs in a disposable publication worktree')
     args = parser.parse_args()
     try:
         if args.command == 'prepare':
+            if args.sync_wind:
+                require(git(ROOT, 'rev-parse', '--abbrev-ref', 'HEAD').strip() == 'HEAD',
+                        'Wind sync requires a detached publication worktree')
+                sync_wind(ROOT)
             record = prepare(mode=args.mode)
             print(f'Prepared {record["mode"]} snapshot {record["snapshotId"]}')
         else:

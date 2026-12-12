@@ -54,6 +54,8 @@ class AssemblyTests(unittest.TestCase):
         for name in ('registry.csv', 'categories.json', 'source-reviews.json'):
             shutil.copy(ROOT / 'data' / name, self.root / 'data' / name)
         shutil.copytree(ROOT / 'data/manual', self.root / 'data/manual')
+        # The correction test removes this series. Keep its dates independent of future Wind exports.
+        (self.root / 'data/manual/bond-issuance.csv').write_text('date,value\n2020-01-31,10\n')
         self.git('init', '-q')
         self.git('config', 'user.email', 'offline@example.test')
         self.git('config', 'user.name', 'Offline test')
@@ -287,7 +289,7 @@ class AssemblyTests(unittest.TestCase):
         manual_path.parent.mkdir(exist_ok=True)
         self.git('rm', '-q', str(manual_path.relative_to(self.root)))
         self.git('commit', '-qm', 'Remove prior input for isolated manual fixture\n\n'
-                 'Manual-Reason: bond-issuance 2011-01-01..2026-12-31: replace with offline fixture')
+                 'Manual-Reason: bond-issuance 2020-01-31: replace with offline fixture')
         manual_path.write_text('date,value\n2026-09-30,0\n2026-10-31,12\n')
         self.git('add', 'data/registry.csv', 'data/source-reviews.json', 'data/manual')
         self.git('commit', '-qm', 'Add illustrative manual input')
