@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T23:07:42.444746Z",
-  "sourceInputCommit": "e254148a6cbaa9ef55f94db2b4d51a0aa8e975bb",
+  "generatedAt": "2026-12-13T22:52:55.973180Z",
+  "sourceInputCommit": "ac37e59049e0367db02a837f97a4832cedcc13cb",
   "sourceFileHashes": {
     "data/categories.json": "41b46e91bcbdfef69a4471b6fbdd3af84d6a1aa3ad01e1c09f57d9c20f89620c",
     "data/registry.csv": "b50012137659cb3493d275c3c1ac7a8c4e4d1b63f026674c3463a7620b963d92",
@@ -179598,15 +179598,15 @@
     "bank-loans": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-02",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-12T00:31:48.020004Z"
     },
     "bank-total-assets": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-02",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-12T00:31:48.020004Z"
     },
     "bond-issuance": {
@@ -179626,22 +179626,22 @@
     "credit-spreads-hy": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-10",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-12T00:31:48.020004Z"
     },
     "credit-spreads-ig": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-10",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-12T00:31:48.020004Z"
     },
     "discount-window": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-09",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-11T00:13:10.313613Z"
     },
     "dollar-index": {
@@ -179654,36 +179654,36 @@
     "effr": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-10",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-12T00:31:48.020004Z"
     },
     "fed-assets": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-09",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-11T00:13:10.313613Z"
     },
     "fed-repo": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-11",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-12T00:31:48.020004Z"
     },
     "fima-repo": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-09",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-11T00:13:10.313613Z"
     },
     "lending-standards": {
       "status": "unchanged",
       "latestObservationDate": "2026-10-01",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-11-17T07:49:52.018793Z"
     },
     "move": {
@@ -179696,43 +179696,43 @@
     "reserve-balances": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-09",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-11T00:13:10.313613Z"
     },
     "reverse-repo": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-11",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-12T00:31:48.020004Z"
     },
     "sofr": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-10",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-12T00:31:48.020004Z"
     },
     "sofr99": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-10",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-12T00:31:48.020004Z"
     },
     "swap-line": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-09",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-11T00:13:10.313613Z"
     },
     "treasury-account": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-09",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-11T00:13:10.313613Z"
     },
     "treasury-bond-issuance": {
@@ -179745,15 +179745,15 @@
     "treasury-yield-chg": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-10",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-12T00:31:48.020004Z"
     },
     "vix": {
       "status": "unchanged",
       "latestObservationDate": "2026-12-10",
-      "lastAttempt": "2026-12-12T23:07:30.127333Z",
-      "lastSuccessfulCheck": "2026-12-12T23:07:30.127333Z",
+      "lastAttempt": "2026-12-13T22:52:45.237110Z",
+      "lastSuccessfulCheck": "2026-12-13T22:52:45.237110Z",
       "lastDataChange": "2026-12-12T00:31:48.020004Z"
     },
     "reserve-assets-ratio": {
@@ -179778,7 +179778,7 @@
       "lastDataChange": null
     }
   },
-  "revisionBaselineSnapshotId": "production-ed2612eaed610e0c06ed440e3bbf687a2a7171fd71b1f201e89a93241a9aa068",
+  "revisionBaselineSnapshotId": "production-8f1cb06e634536ea8fa6d2a14c366e0d617afe024106c92b2102eb7fcd3ce73f",
   "revisionSummary": {
     "added": 0,
     "revised": 0,
@@ -179789,7 +179789,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-02",
-        "ageDays": 10,
+        "ageDays": 11,
         "maxAgeDays": 21,
         "status": "current"
       },
@@ -179803,7 +179803,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-02",
-        "ageDays": 10,
+        "ageDays": 11,
         "maxAgeDays": 21,
         "status": "current"
       },
@@ -179817,7 +179817,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-10",
-        "ageDays": 2,
+        "ageDays": 3,
         "maxAgeDays": 7,
         "status": "current"
       },
@@ -179831,7 +179831,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-10",
-        "ageDays": 2,
+        "ageDays": 3,
         "maxAgeDays": 7,
         "status": "current"
       },
@@ -179845,7 +179845,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-09",
-        "ageDays": 3,
+        "ageDays": 4,
         "maxAgeDays": 14,
         "status": "current"
       },
@@ -179859,7 +179859,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-10",
-        "ageDays": 2,
+        "ageDays": 3,
         "maxAgeDays": 7,
         "status": "current"
       },
@@ -179873,7 +179873,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-09",
-        "ageDays": 3,
+        "ageDays": 4,
         "maxAgeDays": 14,
         "status": "current"
       },
@@ -179887,7 +179887,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-11",
-        "ageDays": 1,
+        "ageDays": 2,
         "maxAgeDays": 7,
         "status": "current"
       },
@@ -179901,7 +179901,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-09",
-        "ageDays": 3,
+        "ageDays": 4,
         "maxAgeDays": 14,
         "status": "current"
       },
@@ -179915,7 +179915,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-10-01",
-        "ageDays": 72,
+        "ageDays": 73,
         "maxAgeDays": 150,
         "status": "current"
       },
@@ -179929,7 +179929,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-09",
-        "ageDays": 3,
+        "ageDays": 4,
         "maxAgeDays": 14,
         "status": "current"
       },
@@ -179943,7 +179943,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-11",
-        "ageDays": 1,
+        "ageDays": 2,
         "maxAgeDays": 7,
         "status": "current"
       },
@@ -179957,7 +179957,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-10",
-        "ageDays": 2,
+        "ageDays": 3,
         "maxAgeDays": 7,
         "status": "current"
       },
@@ -179971,7 +179971,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-10",
-        "ageDays": 2,
+        "ageDays": 3,
         "maxAgeDays": 7,
         "status": "current"
       },
@@ -179985,7 +179985,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-09",
-        "ageDays": 3,
+        "ageDays": 4,
         "maxAgeDays": 14,
         "status": "current"
       },
@@ -179999,7 +179999,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-09",
-        "ageDays": 3,
+        "ageDays": 4,
         "maxAgeDays": 14,
         "status": "current"
       },
@@ -180013,7 +180013,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-10",
-        "ageDays": 2,
+        "ageDays": 3,
         "maxAgeDays": 7,
         "status": "current"
       },
@@ -180027,7 +180027,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-10",
-        "ageDays": 2,
+        "ageDays": 3,
         "maxAgeDays": 7,
         "status": "current"
       },
@@ -180038,5 +180038,5 @@
       }
     }
   },
-  "snapshotId": "production-8f1cb06e634536ea8fa6d2a14c366e0d617afe024106c92b2102eb7fcd3ce73f"
+  "snapshotId": "production-4375299e955473a930ef8d1629342d7e9c2d73fe88cee654d87f6972ac1cc564"
 }
