@@ -9081,6 +9081,10 @@
       {
         "date": "2026-12-14",
         "value": 0.0
+      },
+      {
+        "date": "2026-12-15",
+        "value": 6.0
       }
     ],
     "sofr-tail-spread": [
@@ -18163,6 +18167,10 @@
       {
         "date": "2026-12-14",
         "value": 8.0
+      },
+      {
+        "date": "2026-12-15",
+        "value": 7.0
       }
     ],
     "fed-assets": [
@@ -99133,6 +99141,10 @@
       {
         "date": "2026-12-14",
         "value": 1.01
+      },
+      {
+        "date": "2026-12-15",
+        "value": 1.03
       }
     ],
     "credit-spreads-hy": [
@@ -102303,6 +102315,10 @@
       {
         "date": "2026-12-14",
         "value": 3.85
+      },
+      {
+        "date": "2026-12-15",
+        "value": 3.91
       }
     ],
     "bond-issuance": [
@@ -126099,6 +126115,10 @@
       {
         "date": "2026-12-14",
         "value": 24.61
+      },
+      {
+        "date": "2026-12-15",
+        "value": 25.4
       }
     ],
     "move": [
@@ -143754,5 +143774,5 @@
     "bid-ask-spread": [],
     "price-impact": []
   },
-  "snapshotId": "production-76dca2aa696ef17b5c2965dbf418a6fa4dfee04416c99aa455096d19dabc398b"
+  "snapshotId": "production-e110eb2f6e64cc022e4820a9dcec5bcd344278335a90d6911808e56ca6f3a6a0"
 }
