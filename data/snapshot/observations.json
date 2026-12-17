@@ -9085,6 +9085,10 @@
       {
         "date": "2026-12-15",
         "value": 6.0
+      },
+      {
+        "date": "2026-12-16",
+        "value": 4.0
       }
     ],
     "sofr-tail-spread": [
@@ -18170,6 +18174,10 @@
       },
       {
         "date": "2026-12-15",
+        "value": 7.0
+      },
+      {
+        "date": "2026-12-16",
         "value": 7.0
       }
     ],
@@ -50013,6 +50021,10 @@
       {
         "date": "2026-12-15",
         "value": 0.332
+      },
+      {
+        "date": "2026-12-16",
+        "value": 9.871
       }
     ],
     "discount-window": [
@@ -71245,6 +71257,10 @@
       {
         "date": "2026-12-15",
         "value": 0.0
+      },
+      {
+        "date": "2026-12-16",
+        "value": 0.001
       }
     ],
     "dollar-index": [
@@ -143774,5 +143790,5 @@
     "bid-ask-spread": [],
     "price-impact": []
   },
-  "snapshotId": "production-e110eb2f6e64cc022e4820a9dcec5bcd344278335a90d6911808e56ca6f3a6a0"
+  "snapshotId": "production-5b677c8b83ccadb42ed1e92de70b5863c27e935880cba90f4e9d1a44723e21ed"
 }
