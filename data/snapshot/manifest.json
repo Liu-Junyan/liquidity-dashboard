@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T14:23:26.229218Z",
-  "sourceInputCommit": "924e1e554ece7d6b0391037b30f20bc8052e5729",
+  "generatedAt": "2026-12-18T01:47:07.852990Z",
+  "sourceInputCommit": "6f89dab8565935c406c34620a0689a1034fb5e31",
   "sourceFileHashes": {
     "data/categories.json": "41b46e91bcbdfef69a4471b6fbdd3af84d6a1aa3ad01e1c09f57d9c20f89620c",
     "data/registry.csv": "b50012137659cb3493d275c3c1ac7a8c4e4d1b63f026674c3463a7620b963d92",
@@ -37,13 +37,13 @@
     "credit-spreads-hy": "090b59b5f1186d449c8e1da5d52a333e24034ace92e4a18e47147a9af577a465",
     "credit-spreads-ig": "53c9764c6de3392719a8f7f1e186ddd357a1e08ccb0c18226812c5a1e64d10c5",
     "discount-window": "a150e031fe67e097dda57c46fbff8d7b8755ac396405e27720d66f1903144bc1",
-    "dollar-index": "3945c5e456f7be160fe7f0ecd942bf11a5dd55e40d276fb59e65296c10eb0125",
+    "dollar-index": "0cdf10d1567ac1af1529f9b30bdbca04acc1165072696ac8d968c5a47466de67",
     "effr": "7957dfd295e8497067d8314e355025fedb8d19bba3f545113187f54d9e690834",
     "fed-assets": "43fa85805268dcb719a8a5379f01f400fc7b6995afab6504c7191eee522b0658",
     "fed-repo": "27d305bc8cb244d6d78f28739aada2cf68c4d082726c931e47274e6f3c960579",
     "fima-repo": "85b11a83f0627ecf881615f3f570d4ad65d1c4cdf819bb34756ae325eca17c36",
     "lending-standards": "226bce049a52e917c76ac945a399ef8004b2babd623e03f6a316a1a0f5fdfaa4",
-    "move": "95ca448df9d70b9719affbea9f8b0c9a52cc6c1e07104deb7e70b91a7a42268f",
+    "move": "8d705154c517ce620e98e980f1716e2110d23f77c90f3b8842aecfd10ae10207",
     "reserve-balances": "ad398f719878ec7b07925aaf62f97d54c55058f19ebec146094131e4df7ac47b",
     "reverse-repo": "ea7ce4482e534c094df43c6421139b4993736d96a92c196941d41e7282ae2074",
     "sofr": "4a9fdae52459a6183411c7c9a8b0391fb48eb04a757c74b91eaed88c460e13f4",
@@ -36189,6 +36189,42 @@
       {
         "date": "2026-12-04",
         "value": 104.9478
+      },
+      {
+        "date": "2026-12-07",
+        "value": 104.6505
+      },
+      {
+        "date": "2026-12-08",
+        "value": 104.7326
+      },
+      {
+        "date": "2026-12-09",
+        "value": 104.5666
+      },
+      {
+        "date": "2026-12-10",
+        "value": 105.677
+      },
+      {
+        "date": "2026-12-11",
+        "value": 105.4948
+      },
+      {
+        "date": "2026-12-14",
+        "value": 105.9195
+      },
+      {
+        "date": "2026-12-15",
+        "value": 105.8153
+      },
+      {
+        "date": "2026-12-16",
+        "value": 106.5914
+      },
+      {
+        "date": "2026-12-17",
+        "value": 106.0641
       }
     ],
     "effr": [
@@ -96585,6 +96621,42 @@
       {
         "date": "2026-12-04",
         "value": 90.43
+      },
+      {
+        "date": "2026-12-07",
+        "value": 94.25
+      },
+      {
+        "date": "2026-12-08",
+        "value": 93.51
+      },
+      {
+        "date": "2026-12-09",
+        "value": 88.74
+      },
+      {
+        "date": "2026-12-10",
+        "value": 86.09
+      },
+      {
+        "date": "2026-12-11",
+        "value": 87.59
+      },
+      {
+        "date": "2026-12-14",
+        "value": 92.36
+      },
+      {
+        "date": "2026-12-15",
+        "value": 92.6
+      },
+      {
+        "date": "2026-12-16",
+        "value": 86.56
+      },
+      {
+        "date": "2026-12-17",
+        "value": 87.84
       }
     ],
     "reserve-balances": [
@@ -179361,7 +179433,7 @@
       "sourceUnit": "none",
       "normalizedUnit": "none",
       "sourceReference": "data/sources/wind/Wind-data.xlsx; sheet market; column USDX",
-      "sourceHash": "3945c5e456f7be160fe7f0ecd942bf11a5dd55e40d276fb59e65296c10eb0125",
+      "sourceHash": "0cdf10d1567ac1af1529f9b30bdbca04acc1165072696ac8d968c5a47466de67",
       "requestParameters": {},
       "transformation": "lin"
     },
@@ -179471,7 +179543,7 @@
       "sourceUnit": "none",
       "normalizedUnit": "none",
       "sourceReference": "data/sources/wind/Wind-data.xlsx; sheet market; column MOVE",
-      "sourceHash": "95ca448df9d70b9719affbea9f8b0c9a52cc6c1e07104deb7e70b91a7a42268f",
+      "sourceHash": "8d705154c517ce620e98e980f1716e2110d23f77c90f3b8842aecfd10ae10207",
       "requestParameters": {},
       "transformation": "lin"
     },
@@ -179734,7 +179806,7 @@
     },
     "dollar-index": {
       "status": "imported",
-      "latestObservationDate": "2026-12-04",
+      "latestObservationDate": "2026-12-17",
       "lastAttempt": null,
       "lastSuccessfulCheck": null,
       "lastDataChange": null
@@ -179776,7 +179848,7 @@
     },
     "move": {
       "status": "imported",
-      "latestObservationDate": "2026-12-04",
+      "latestObservationDate": "2026-12-17",
       "lastAttempt": null,
       "lastSuccessfulCheck": null,
       "lastDataChange": null
@@ -179866,9 +179938,9 @@
       "lastDataChange": null
     }
   },
-  "revisionBaselineSnapshotId": "production-e110eb2f6e64cc022e4820a9dcec5bcd344278335a90d6911808e56ca6f3a6a0",
+  "revisionBaselineSnapshotId": "production-5b677c8b83ccadb42ed1e92de70b5863c27e935880cba90f4e9d1a44723e21ed",
   "revisionSummary": {
-    "added": 6,
+    "added": 18,
     "revised": 0,
     "removed": 0
   },
@@ -180126,5 +180198,5 @@
       }
     }
   },
-  "snapshotId": "production-5b677c8b83ccadb42ed1e92de70b5863c27e935880cba90f4e9d1a44723e21ed"
+  "snapshotId": "production-32bdfe4dba8e8d17141dab976b3ef41a533255fda64ff2ef1715a3bbbf6cd815"
 }
