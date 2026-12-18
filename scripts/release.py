@@ -92,7 +92,7 @@ def validate_restored_artifact(repo, target, documents):
 
 
 def reusable_record(repo, *, manual=None):
-    """Recognize a merged data PR without creating a second data PR forever.
+    """Reuse a verified release when retrying a deployment from saved inputs.
 
     Any intervening source/manual/UI change invalidates reuse. The next run
     assembles against that new default-branch revision instead.

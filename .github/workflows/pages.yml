@@ -58,7 +58,6 @@ jobs:
     permissions:
       actions: read
       contents: write
-      pull-requests: write
       pages: write
       id-token: write
     environment:
@@ -83,13 +82,11 @@ jobs:
         id: candidate
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
-          GH_TOKEN: ${{ github.token }}
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
           PUBLICATION_MODE: ${{ github.event_name == 'schedule' && 'refresh' || github.event_name == 'workflow_dispatch' && inputs.mode || 'publish' }}
           ROLLBACK_COMMIT: ${{ inputs.rollback_commit }}
-          DELIVERY: ${{ vars.DATA_UPDATE_DELIVERY || 'auto' }}
         run: |
-          args=(--push --branch "$DEFAULT_BRANCH" --mode "$PUBLICATION_MODE" --delivery "$DELIVERY")
+          args=(--push --branch "$DEFAULT_BRANCH" --mode "$PUBLICATION_MODE")
           if [ -n "$ROLLBACK_COMMIT" ]; then
             args+=(--rollback "$ROLLBACK_COMMIT")
           fi
@@ -111,10 +108,10 @@ jobs:
         run: |
           # Upload completion can precede visibility to the Pages action.
           endpoint="repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages"
-          for delay in 10 10 20 40 40; do
-            sleep "$delay"
-            ids=$(gh api "$endpoint" --jq '.artifacts[] | select(.expired == false) | .id')
-            if [[ -n "$ARTIFACT_ID" && "$ids" == "$ARTIFACT_ID" ]]; then
+          for delay in 0 10 10 20 40 40; do
+            if (( delay > 0 )); then sleep "$delay"; fi
+            if ids=$(gh api "$endpoint" --jq '.artifacts[] | select(.expired == false) | .id') &&
+               [[ -n "$ARTIFACT_ID" && "$ids" == "$ARTIFACT_ID" ]]; then
               echo "Pages artifact $ARTIFACT_ID is visible for run $GITHUB_RUN_ID."
               exit 0
             fi

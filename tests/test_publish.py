@@ -1,4 +1,4 @@
-"""Offline release exercises use real Git commits, remotes, merges and push races."""
+"""Offline release exercises use real Git commits, remotes and push races."""
 import json
 import shutil
 import subprocess
@@ -7,7 +7,7 @@ import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from openpyxl import Workbook
 
@@ -187,47 +187,7 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(second['artifact'], result['artifact'])
         self.assertEqual(git(self.repo, 'worktree', 'list').count('\n'), 1)
 
-    def test_concurrent_input_commit_forces_fresh_assembly(self):
-        calls = []
-
-        def advance(repo):
-            build_candidate(repo)
-            calls.append(repo)
-            if len(calls) == 1:
-                categories = self.repo / 'data/categories.json'
-                categories.write_text(categories.read_text() + '\n')
-                self.new_input = self.commit('New category input while candidate builds')
-                git(self.repo, 'push', 'origin', 'main')
-
-        result = publish.publish(self.repo, verify=advance)
-        self.assertEqual(len(calls), 2)
-        self.assertTrue(result['deploy'])
-        manifest = json.loads((self.repo / 'dist/data/manifest.json').read_text())
-        self.assertEqual(manifest['sourceInputCommit'], self.new_input)
-        self.assertTrue(release.is_ancestor(self.repo, self.new_input, result['artifact']))
-
-    def test_race_at_push_retries_instead_of_force_pushing(self):
-        real_run = subprocess.run
-        advanced = []
-
-        def racing_run(command, **kwargs):
-            if (len(command) > 4 and command[:1] == ['git'] and command[3:5] == ['push', 'origin']
-                    and command[-1].endswith(':refs/heads/main') and not advanced):
-                advanced.append(True)
-                (self.repo / 'data/categories.json').write_text(
-                    (self.repo / 'data/categories.json').read_text() + '\n')
-                self.new_input = self.commit('Input advances at push')
-                git(self.repo, 'push', 'origin', 'main')
-            return real_run(command, **kwargs)
-
-        with patch('scripts.publish.subprocess.run', side_effect=racing_run):
-            result = self.publish()
-        self.assertTrue(result['deploy'])
-        self.assertTrue(release.is_ancestor(self.repo, self.new_input, result['artifact']))
-        manifest = json.loads((self.repo / 'dist/data/manifest.json').read_text())
-        self.assertEqual(manifest['sourceInputCommit'], self.new_input)
-
-    def test_continuous_input_changes_fail_without_replacing_previous_output(self):
+    def test_concurrent_input_skips_deployment_without_rebuilding(self):
         output = self.repo / 'dist'
         output.mkdir()
         (output / 'previous').write_text('Prior deployment')
@@ -236,12 +196,42 @@ class PublicationTests(unittest.TestCase):
             build_candidate(repo)
             path = self.repo / 'data/categories.json'
             path.write_text(path.read_text() + '\n')
-            self.commit('New input')
+            self.new_input = self.commit('New category input while candidate builds')
             git(self.repo, 'push', 'origin', 'main')
 
-        with self.assertRaisesRegex(ValueError, 'kept advancing'):
-            publish.publish(self.repo, verify=advance, attempts=2)
+        verify = Mock(side_effect=advance)
+        result = self.publish(verify=verify)
+        verify.assert_called_once()
+        self.assertFalse(result['deploy'])
+        self.assertIn('Superseded', result['summary'])
+        self.assertEqual(self.current(), self.new_input)
         self.assertEqual((output / 'previous').read_text(), 'Prior deployment')
+        self.assertEqual(git(self.repo, 'worktree', 'list').count('\n'), 1)
+
+        # A subsequent run starts from the newer commit.
+        self.assertTrue(self.publish()['deploy'])
+        manifest = json.loads((output / 'data/manifest.json').read_text())
+        self.assertEqual(manifest['sourceInputCommit'], self.new_input)
+
+    def test_race_at_push_fails_without_overwriting_new_input(self):
+        original_head = publish.remote_head
+        calls = []
+
+        def advance_after_check(repo, branch):
+            tip = original_head(repo, branch)
+            calls.append(tip)
+            if len(calls) == 2:
+                path = self.repo / 'data/categories.json'
+                path.write_text(path.read_text() + '\n')
+                self.new_input = self.commit('Input advances at push')
+                git(self.repo, 'push', 'origin', 'main')
+            return tip
+
+        with patch('scripts.publish.remote_head', side_effect=advance_after_check):
+            with self.assertRaisesRegex(ValueError, 'Push to main failed'):
+                self.publish()
+        self.assertEqual(self.current(), self.new_input)
+        self.assertFalse((self.repo / 'dist').exists())
 
     def test_input_advancing_after_artifact_push_skips_upload(self):
         original_head = publish.remote_head
@@ -323,34 +313,16 @@ class PublicationTests(unittest.TestCase):
             self.publish()
         self.assertEqual(self.current(), invalid)
 
-    def test_data_pr_merge_publishes_without_another_generated_commit(self):
-        self.save_wind(total=11)
-        self.commit('Wind correction')
-        git(self.repo, 'push', 'origin', 'main')
-        prs = []
-        result = self.publish(delivery='pull-request', open_pr=lambda *args: prs.append(args) or 'test-pr')
-        self.assertFalse(result['deploy'])
-        self.assertFalse((self.repo / 'dist').exists())
-        candidate = prs[0][0]
-        git(self.repo, 'fetch', 'origin', candidate)
-        self.assertIn('Manual-Reason: bond-issuance', prs[0][3])
-        git(self.repo, 'merge', '--no-ff', '-m', 'Merge data update', '-m', prs[0][3], 'FETCH_HEAD')
-        merged = git(self.repo, 'rev-parse', 'HEAD').strip()
-        git(self.repo, 'push', 'origin', 'main')
-        adopted = self.publish(delivery='pull-request', open_pr=lambda *args: self.fail('Recursive PR'))
-        self.assertTrue(adopted['deploy'])
-        self.assertEqual(adopted['artifact'], merged)
-
-    def test_rejected_default_branch_push_falls_back_to_data_pr(self):
+    def test_rejected_push_fails_without_creating_another_branch(self):
         hook = self.remote / 'hooks/update'
         hook.write_text('#!/bin/sh\n[ "$1" != "refs/heads/main" ]\n')
         hook.chmod(0o755)
         before = self.current()
-        prs = []
-        result = self.publish(open_pr=lambda *args: prs.append(args) or 'test-pr')
-        self.assertFalse(result['deploy'])
+        with self.assertRaisesRegex(ValueError, 'Push to main failed'):
+            self.publish()
         self.assertEqual(before, self.current())
-        self.assertTrue(prs[0][0].startswith('automation/data-'))
+        self.assertEqual(git(self.remote, 'for-each-ref', '--format=%(refname)', 'refs/heads'), 'refs/heads/main\n')
+        self.assertFalse((self.repo / 'dist').exists())
 
     def test_rollback_redeploys_release_then_publish_resumes_current_release(self):
         first = self.publish()
@@ -366,8 +338,7 @@ class PublicationTests(unittest.TestCase):
         second = self.publish()
         current_release = (output / 'data/release.json').read_bytes()
         self.assertNotEqual(first['artifact'], second['artifact'])
-        result = self.publish(mode='rollback', rollback=first['artifact'], delivery='pull-request',
-                              open_pr=lambda *args: self.fail('Rollback opened a PR'))
+        result = self.publish(mode='rollback', rollback=first['artifact'])
         self.assertTrue(result['deploy'])
         self.assertEqual(result['artifact'], first['artifact'])
         self.assertEqual(self.current(), second['artifact'])
@@ -421,7 +392,7 @@ class PublicationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'symlinks'):
             release.validate_public_tree(self.repo / 'dist')
 
-    def test_tampered_merged_artifact_fails_validation(self):
+    def test_tampered_saved_artifact_fails_validation(self):
         self.publish()
         self.sync()
         path = self.repo / 'data/automatic/sofr.json'
@@ -432,7 +403,7 @@ class PublicationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'hash'):
             release.prepare(self.repo)
 
-    def test_source_change_after_data_pr_requires_reassembly(self):
+    def test_source_change_after_publication_requires_reassembly(self):
         self.publish()
         self.sync()
         path = self.repo / 'data/categories.json'
