@@ -3181,6 +3181,10 @@
     {
       "date": "2026-12-15",
       "value": 1.03
+    },
+    {
+      "date": "2026-12-16",
+      "value": 1.03
     }
   ],
   "metadata": {
@@ -3189,7 +3193,7 @@
     "frequency_short": "D",
     "seasonal_adjustment_short": "NSA",
     "observation_start": "2023-12-18",
-    "observation_end": "2026-12-15"
+    "observation_end": "2026-12-16"
   },
   "requestParameters": {
     "series_id": "BAMLC0A0CM",
@@ -3201,22 +3205,22 @@
     "limit": 100000,
     "offset": 0
   },
-  "sourceHash": "53c9764c6de3392719a8f7f1e186ddd357a1e08ccb0c18226812c5a1e64d10c5",
+  "sourceHash": "ba64bc4ecb6358d1bd300f09ad94600ec06213f7e7aa8f961c0786975ba5a9e8",
   "revisionSummary": {
-    "added": 0,
+    "added": 1,
     "removed": 0,
     "revised": 0
   },
   "error": null,
   "outcome": {
-    "status": "unchanged",
-    "latestObservationDate": "2026-12-15",
-    "lastAttempt": "2026-12-17T14:23:13.717981Z",
-    "lastSuccessfulCheck": "2026-12-17T14:23:13.717981Z",
-    "lastDataChange": "2026-12-16T17:58:10.363442Z"
+    "status": "updated",
+    "latestObservationDate": "2026-12-16",
+    "lastAttempt": "2026-12-18T13:54:25.603011Z",
+    "lastSuccessfulCheck": "2026-12-18T13:54:25.603011Z",
+    "lastDataChange": "2026-12-18T13:54:25.603011Z"
   },
   "freshness": {
-    "latestNumericDate": "2026-12-15",
+    "latestNumericDate": "2026-12-16",
     "ageDays": 2,
     "maxAgeDays": 7,
     "status": "current"
