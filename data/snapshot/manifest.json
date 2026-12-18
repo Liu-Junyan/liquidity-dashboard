@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T01:47:07.852990Z",
-  "sourceInputCommit": "6f89dab8565935c406c34620a0689a1034fb5e31",
+  "generatedAt": "2026-12-18T02:12:16.983507Z",
+  "sourceInputCommit": "09c02e4e8a3ff53cb8c93163a3d8853a9470730a",
   "sourceFileHashes": {
     "data/categories.json": "41b46e91bcbdfef69a4471b6fbdd3af84d6a1aa3ad01e1c09f57d9c20f89620c",
     "data/registry.csv": "b50012137659cb3493d275c3c1ac7a8c4e4d1b63f026674c3463a7620b963d92",
@@ -23,9 +23,9 @@
     "scripts/policies.py": "89584ffae062dde145593838628ce566d8d8145535b6bf7b52382f413f577b46",
     "scripts/providers/__init__.py": "78e5397c274726362e57c18eeda036d2a7a90ff8221cf8cb407b6df93f17c4c5",
     "scripts/providers/fred.py": "58fb3454a7ba40c1ab75c95ba7b1c31f10047a02c9e5731439ff8ff137dfd92e",
-    "scripts/publish.py": "1e2ff9303c03c354ec1a80dd41ca9351c549e4471c4dde651a90b83d556df04d",
+    "scripts/publish.py": "6dc738c16f91076c15a9aa48d4828b1ae4b151e6dccadb23cf53d149fc5d3f77",
     "scripts/registry.py": "cb598e9e3222f62a25c0d328e5c4a1142b3f32f8e69131804aa7de01885b7e29",
-    "scripts/release.py": "1cf00fb876cdc7651d990dfd2f3904bda0a5ae5a9cb67244883d087fe7a5eb1d"
+    "scripts/release.py": "a1f5e15713239adfb9ea47b13520f320951a5c19b4cb4132df780c068886ec2e"
   },
   "modifiedSourceFiles": [],
   "policyVersion": "8",
@@ -179938,9 +179938,9 @@
       "lastDataChange": null
     }
   },
-  "revisionBaselineSnapshotId": "production-5b677c8b83ccadb42ed1e92de70b5863c27e935880cba90f4e9d1a44723e21ed",
+  "revisionBaselineSnapshotId": "production-32bdfe4dba8e8d17141dab976b3ef41a533255fda64ff2ef1715a3bbbf6cd815",
   "revisionSummary": {
-    "added": 18,
+    "added": 0,
     "revised": 0,
     "removed": 0
   },
@@ -180198,5 +180198,5 @@
       }
     }
   },
-  "snapshotId": "production-32bdfe4dba8e8d17141dab976b3ef41a533255fda64ff2ef1715a3bbbf6cd815"
+  "snapshotId": "production-b04bdd8fff3d1a8d74546a49fb3d6e3abb12808f5fdf97413bbe50c73bec6762"
 }
