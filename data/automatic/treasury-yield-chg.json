@@ -17731,21 +17731,21 @@
   },
   "sourceHash": "bebef399bbd63d0661ef7c24d61bf4f4760673f26dc24adc81818b0f65ca8831",
   "revisionSummary": {
-    "added": 1,
+    "added": 0,
     "removed": 0,
     "revised": 0
   },
   "error": null,
   "outcome": {
-    "status": "updated",
+    "status": "unchanged",
     "latestObservationDate": "2026-12-17",
-    "lastAttempt": "2026-12-19T13:15:19.723678Z",
-    "lastSuccessfulCheck": "2026-12-19T13:15:19.723678Z",
+    "lastAttempt": "2026-12-20T13:21:09.611302Z",
+    "lastSuccessfulCheck": "2026-12-20T13:21:09.611302Z",
     "lastDataChange": "2026-12-19T13:15:19.723678Z"
   },
   "freshness": {
     "latestNumericDate": "2026-12-17",
-    "ageDays": 2,
+    "ageDays": 3,
     "maxAgeDays": 7,
     "status": "current"
   }

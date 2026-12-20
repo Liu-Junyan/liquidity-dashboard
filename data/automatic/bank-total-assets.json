@@ -3567,21 +3567,21 @@
   },
   "sourceHash": "dcc4101cdb898f85178fb24881671a07201b96202daba0231575961e30275844",
   "revisionSummary": {
-    "added": 1,
+    "added": 0,
     "removed": 0,
-    "revised": 189
+    "revised": 0
   },
   "error": null,
   "outcome": {
-    "status": "updated",
+    "status": "unchanged",
     "latestObservationDate": "2026-12-09",
-    "lastAttempt": "2026-12-19T13:15:19.723678Z",
-    "lastSuccessfulCheck": "2026-12-19T13:15:19.723678Z",
+    "lastAttempt": "2026-12-20T13:21:09.611302Z",
+    "lastSuccessfulCheck": "2026-12-20T13:21:09.611302Z",
     "lastDataChange": "2026-12-19T13:15:19.723678Z"
   },
   "freshness": {
     "latestNumericDate": "2026-12-09",
-    "ageDays": 10,
+    "ageDays": 11,
     "maxAgeDays": 21,
     "status": "current"
   }

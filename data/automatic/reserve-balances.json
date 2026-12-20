@@ -3579,13 +3579,13 @@
   "outcome": {
     "status": "unchanged",
     "latestObservationDate": "2026-12-16",
-    "lastAttempt": "2026-12-19T13:15:19.723678Z",
-    "lastSuccessfulCheck": "2026-12-19T13:15:19.723678Z",
+    "lastAttempt": "2026-12-20T13:21:09.611302Z",
+    "lastSuccessfulCheck": "2026-12-20T13:21:09.611302Z",
     "lastDataChange": "2026-12-18T13:54:25.603011Z"
   },
   "freshness": {
     "latestNumericDate": "2026-12-16",
-    "ageDays": 3,
+    "ageDays": 4,
     "maxAgeDays": 14,
     "status": "current"
   }
