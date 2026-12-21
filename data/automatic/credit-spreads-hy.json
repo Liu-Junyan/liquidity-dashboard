@@ -11,18 +11,6 @@
   "transformation": "lin",
   "observations": [
     {
-      "date": "2023-12-19",
-      "value": 3.46
-    },
-    {
-      "date": "2023-12-20",
-      "value": 3.43
-    },
-    {
-      "date": "2023-12-21",
-      "value": 3.41
-    },
-    {
       "date": "2023-12-22",
       "value": 3.39
     },
@@ -3185,6 +3173,10 @@
     {
       "date": "2026-12-17",
       "value": 3.71
+    },
+    {
+      "date": "2026-12-18",
+      "value": 3.65
     }
   ],
   "metadata": {
@@ -3192,8 +3184,8 @@
     "units": "Percent",
     "frequency_short": "D",
     "seasonal_adjustment_short": "NSA",
-    "observation_start": "2023-12-19",
-    "observation_end": "2026-12-17"
+    "observation_start": "2023-12-22",
+    "observation_end": "2026-12-18"
   },
   "requestParameters": {
     "series_id": "BAMLH0A0HYM2",
@@ -3205,22 +3197,22 @@
     "limit": 100000,
     "offset": 0
   },
-  "sourceHash": "aa63dc0f4afdbf5882ea3319ebc5bc4d7d5b3c49e27fac0009f441231cede94d",
+  "sourceHash": "12fb1c9d2acb3effde6dc7570b0a2721dc4f9e839b88a4173ffff78a18e6920c",
   "revisionSummary": {
-    "added": 0,
-    "removed": 0,
+    "added": 1,
+    "removed": 3,
     "revised": 0
   },
   "error": null,
   "outcome": {
-    "status": "unchanged",
-    "latestObservationDate": "2026-12-17",
-    "lastAttempt": "2026-12-20T13:21:09.611302Z",
-    "lastSuccessfulCheck": "2026-12-20T13:21:09.611302Z",
-    "lastDataChange": "2026-12-19T13:15:19.723678Z"
+    "status": "updated",
+    "latestObservationDate": "2026-12-18",
+    "lastAttempt": "2026-12-21T16:52:48.706655Z",
+    "lastSuccessfulCheck": "2026-12-21T16:52:48.706655Z",
+    "lastDataChange": "2026-12-21T16:52:48.706655Z"
   },
   "freshness": {
-    "latestNumericDate": "2026-12-17",
+    "latestNumericDate": "2026-12-18",
     "ageDays": 3,
     "maxAgeDays": 7,
     "status": "current"

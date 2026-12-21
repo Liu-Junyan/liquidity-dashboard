@@ -9093,6 +9093,10 @@
       {
         "date": "2026-12-17",
         "value": 3.0
+      },
+      {
+        "date": "2026-12-18",
+        "value": 4.0
       }
     ],
     "sofr-tail-spread": [
@@ -18187,6 +18191,10 @@
       {
         "date": "2026-12-17",
         "value": 7.0
+      },
+      {
+        "date": "2026-12-18",
+        "value": 6.0
       }
     ],
     "fed-assets": [
@@ -96083,18 +96091,6 @@
     ],
     "credit-spreads-ig": [
       {
-        "date": "2023-12-19",
-        "value": 1.05
-      },
-      {
-        "date": "2023-12-20",
-        "value": 1.06
-      },
-      {
-        "date": "2023-12-21",
-        "value": 1.07
-      },
-      {
         "date": "2023-12-22",
         "value": 1.07
       },
@@ -99257,21 +99253,13 @@
       {
         "date": "2026-12-17",
         "value": 0.99
+      },
+      {
+        "date": "2026-12-18",
+        "value": 0.97
       }
     ],
     "credit-spreads-hy": [
-      {
-        "date": "2023-12-19",
-        "value": 3.46
-      },
-      {
-        "date": "2023-12-20",
-        "value": 3.43
-      },
-      {
-        "date": "2023-12-21",
-        "value": 3.41
-      },
       {
         "date": "2023-12-22",
         "value": 3.39
@@ -102435,6 +102423,10 @@
       {
         "date": "2026-12-17",
         "value": 3.71
+      },
+      {
+        "date": "2026-12-18",
+        "value": 3.65
       }
     ],
     "bond-issuance": [
@@ -126247,6 +126239,10 @@
       {
         "date": "2026-12-17",
         "value": 20.38
+      },
+      {
+        "date": "2026-12-18",
+        "value": 17.39
       }
     ],
     "move": [
@@ -143942,5 +143938,5 @@
     "bid-ask-spread": [],
     "price-impact": []
   },
-  "snapshotId": "production-3ae9c87c57318dbd9e2dc820f1bbea2d4a96d76fea863d7f1ca636ad3734716e"
+  "snapshotId": "production-a3ad0ba13a099bb89405a1fde4fab550e72c878d1ee78b2fd6c9ab3e4cba0807"
 }
