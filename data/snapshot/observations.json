@@ -88991,6 +88991,10 @@
       {
         "date": "2026-12-17",
         "value": 106.0641
+      },
+      {
+        "date": "2026-12-18",
+        "value": 106.4447
       }
     ],
     "swap-line": [
@@ -143929,10 +143933,14 @@
       {
         "date": "2026-12-17",
         "value": 87.84
+      },
+      {
+        "date": "2026-12-18",
+        "value": 87.04
       }
     ],
     "bid-ask-spread": [],
     "price-impact": []
   },
-  "snapshotId": "production-d9eaca94b895e808b11e0d83caf83f0f6d0adb883f74d4370aa559040c4f7781"
+  "snapshotId": "production-3ae9c87c57318dbd9e2dc820f1bbea2d4a96d76fea863d7f1ca636ad3734716e"
 }

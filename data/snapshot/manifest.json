@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T13:21:22.244548Z",
-  "sourceInputCommit": "aafb7831a26590374be4846059de751a097705d5",
+  "generatedAt": "2026-12-21T02:02:58.331009Z",
+  "sourceInputCommit": "722266d424d192a2989e18d6676e3aef27d147f2",
   "sourceFileHashes": {
     "data/categories.json": "41b46e91bcbdfef69a4471b6fbdd3af84d6a1aa3ad01e1c09f57d9c20f89620c",
     "data/registry.csv": "b50012137659cb3493d275c3c1ac7a8c4e4d1b63f026674c3463a7620b963d92",
@@ -37,13 +37,13 @@
     "credit-spreads-hy": "aa63dc0f4afdbf5882ea3319ebc5bc4d7d5b3c49e27fac0009f441231cede94d",
     "credit-spreads-ig": "ad1cfffc9ef876e4858dee07801071ae92433f4361ca1659cf6bea05b9fc5cff",
     "discount-window": "b4e69e618777367ec9234d3c2b62e47fd62282ecd7219b5cdc6f2405fa916584",
-    "dollar-index": "0cdf10d1567ac1af1529f9b30bdbca04acc1165072696ac8d968c5a47466de67",
+    "dollar-index": "e5b1538c5ab90c0ab7deae951e392d6347d79afd3ffaaab02d731af4d6e833fa",
     "effr": "ec98aec208f8cc6b87a2525c7d10afbab016b157733944cbc782353e4fe51059",
     "fed-assets": "b573fc150a85bfdb8e62dd7f28ee7c9508df21e2f16af83683537cee52014e8a",
     "fed-repo": "3b84a3205423e117e7fe12b2fdcd968aeea6fcf9a8a2c7c2308aa2997199a64f",
     "fima-repo": "455e18d7b24ae026c21c30377eb781375f7d5eadcfd19f1534a6d5e45ba86ef4",
     "lending-standards": "226bce049a52e917c76ac945a399ef8004b2babd623e03f6a316a1a0f5fdfaa4",
-    "move": "8d705154c517ce620e98e980f1716e2110d23f77c90f3b8842aecfd10ae10207",
+    "move": "1f879a6fe51d70296f9686533507f86a1c7bf004603f1a2afc979db272f7c417",
     "reserve-balances": "0a4a8ee9bca3b1514722bc685f3eee86d48f6c5c0d7b32605ee12dde1a1f1e6b",
     "reverse-repo": "c001ede0d8e6fd63b701d1373833a69f81a9993995c890e73698a29ae647be9a",
     "sofr": "c72e311e6a7b9cd9b1f8ad40c80d7c8de373bb2833ff92bee0f6502425940a67",
@@ -36245,6 +36245,10 @@
       {
         "date": "2026-12-17",
         "value": 106.0641
+      },
+      {
+        "date": "2026-12-18",
+        "value": 106.4447
       }
     ],
     "effr": [
@@ -96697,6 +96701,10 @@
       {
         "date": "2026-12-17",
         "value": 87.84
+      },
+      {
+        "date": "2026-12-18",
+        "value": 87.04
       }
     ],
     "reserve-balances": [
@@ -179517,7 +179525,7 @@
       "sourceUnit": "none",
       "normalizedUnit": "none",
       "sourceReference": "data/sources/wind/Wind-data.xlsx; sheet market; column USDX",
-      "sourceHash": "0cdf10d1567ac1af1529f9b30bdbca04acc1165072696ac8d968c5a47466de67",
+      "sourceHash": "e5b1538c5ab90c0ab7deae951e392d6347d79afd3ffaaab02d731af4d6e833fa",
       "requestParameters": {},
       "transformation": "lin"
     },
@@ -179627,7 +179635,7 @@
       "sourceUnit": "none",
       "normalizedUnit": "none",
       "sourceReference": "data/sources/wind/Wind-data.xlsx; sheet market; column MOVE",
-      "sourceHash": "8d705154c517ce620e98e980f1716e2110d23f77c90f3b8842aecfd10ae10207",
+      "sourceHash": "1f879a6fe51d70296f9686533507f86a1c7bf004603f1a2afc979db272f7c417",
       "requestParameters": {},
       "transformation": "lin"
     },
@@ -179890,7 +179898,7 @@
     },
     "dollar-index": {
       "status": "imported",
-      "latestObservationDate": "2026-12-17",
+      "latestObservationDate": "2026-12-18",
       "lastAttempt": null,
       "lastSuccessfulCheck": null,
       "lastDataChange": null
@@ -179932,7 +179940,7 @@
     },
     "move": {
       "status": "imported",
-      "latestObservationDate": "2026-12-17",
+      "latestObservationDate": "2026-12-18",
       "lastAttempt": null,
       "lastSuccessfulCheck": null,
       "lastDataChange": null
@@ -180022,9 +180030,9 @@
       "lastDataChange": null
     }
   },
-  "revisionBaselineSnapshotId": "production-042af324ee456f859abe1b47b07d38c9df375e922ad8e7a911e77ccafe0dec47",
+  "revisionBaselineSnapshotId": "production-d9eaca94b895e808b11e0d83caf83f0f6d0adb883f74d4370aa559040c4f7781",
   "revisionSummary": {
-    "added": 0,
+    "added": 2,
     "revised": 0,
     "removed": 0
   },
@@ -180282,5 +180290,5 @@
       }
     }
   },
-  "snapshotId": "production-d9eaca94b895e808b11e0d83caf83f0f6d0adb883f74d4370aa559040c4f7781"
+  "snapshotId": "production-3ae9c87c57318dbd9e2dc820f1bbea2d4a96d76fea863d7f1ca636ad3734716e"
 }
