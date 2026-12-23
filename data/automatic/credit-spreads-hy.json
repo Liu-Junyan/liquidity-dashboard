@@ -3200,20 +3200,20 @@
   "sourceHash": "12fb1c9d2acb3effde6dc7570b0a2721dc4f9e839b88a4173ffff78a18e6920c",
   "revisionSummary": {
     "added": 0,
-    "removed": 0,
-    "revised": 0
+    "revised": 0,
+    "removed": 0
   },
-  "error": null,
+  "error": "FRED history does not match requested/metadata bounds; retry full refresh",
   "outcome": {
-    "status": "unchanged",
+    "status": "retained",
     "latestObservationDate": "2026-12-18",
-    "lastAttempt": "2026-12-22T15:00:17.294582Z",
+    "lastAttempt": "2026-12-23T14:55:01.628318Z",
     "lastSuccessfulCheck": "2026-12-22T15:00:17.294582Z",
     "lastDataChange": "2026-12-21T16:52:48.706655Z"
   },
   "freshness": {
     "latestNumericDate": "2026-12-18",
-    "ageDays": 4,
+    "ageDays": 5,
     "maxAgeDays": 7,
     "status": "current"
   }
