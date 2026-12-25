@@ -50101,6 +50101,10 @@
       {
         "date": "2026-12-23",
         "value": 1.415
+      },
+      {
+        "date": "2026-12-24",
+        "value": 0.85
       }
     ],
     "discount-window": [
@@ -71361,6 +71365,10 @@
       {
         "date": "2026-12-23",
         "value": 0.001
+      },
+      {
+        "date": "2026-12-24",
+        "value": 0.0
       }
     ],
     "dollar-index": [
@@ -143998,5 +144006,5 @@
     "bid-ask-spread": [],
     "price-impact": []
   },
-  "snapshotId": "production-0a976eefa11181cc40a88ec1cf5cd681dab21579d6cb8fd41906562d8fa877ad"
+  "snapshotId": "production-49476e9177d442c644b5e0decd59b634951ac30a2ede6f66d1c71983c25fb95a"
 }
