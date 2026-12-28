@@ -89059,6 +89059,26 @@
       {
         "date": "2026-12-18",
         "value": 106.4447
+      },
+      {
+        "date": "2026-12-21",
+        "value": 106.179
+      },
+      {
+        "date": "2026-12-22",
+        "value": 106.131
+      },
+      {
+        "date": "2026-12-23",
+        "value": 106.3305
+      },
+      {
+        "date": "2026-12-24",
+        "value": 106.1144
+      },
+      {
+        "date": "2026-12-25",
+        "value": 106.1201
       }
     ],
     "swap-line": [
@@ -144001,10 +144021,30 @@
       {
         "date": "2026-12-18",
         "value": 87.04
+      },
+      {
+        "date": "2026-12-21",
+        "value": 86.93
+      },
+      {
+        "date": "2026-12-22",
+        "value": 86.89
+      },
+      {
+        "date": "2026-12-23",
+        "value": 85.05
+      },
+      {
+        "date": "2026-12-24",
+        "value": 82.73
+      },
+      {
+        "date": "2026-12-25",
+        "value": null
       }
     ],
     "bid-ask-spread": [],
     "price-impact": []
   },
-  "snapshotId": "production-b295ab39420cc339432cc8215f9f7f058ea13751ec1aa114adbe6cf00a4d56d3"
+  "snapshotId": "production-78ff5e99b838c1d53ef835ae4593f994e6584a17bdae0b6c69d558c897ca773d"
 }

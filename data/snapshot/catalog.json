@@ -4,9 +4,9 @@
     "mode": "production",
     "isDemo": false,
     "publisher": "Junyan Liu",
-    "generatedAt": "2026-12-27T14:36:14.820394Z",
+    "generatedAt": "2026-12-28T06:39:51.992858Z",
     "observationStart": "2010-01-01",
-    "observationEnd": "2026-12-24"
+    "observationEnd": "2026-12-25"
   },
   "categories": [
     {
@@ -1110,5 +1110,5 @@
       "notices": []
     }
   ],
-  "snapshotId": "production-b295ab39420cc339432cc8215f9f7f058ea13751ec1aa114adbe6cf00a4d56d3"
+  "snapshotId": "production-78ff5e99b838c1d53ef835ae4593f994e6584a17bdae0b6c69d558c897ca773d"
 }

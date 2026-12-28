@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T14:36:14.820394Z",
-  "sourceInputCommit": "a552b272bddbfbe0e679848dda50d59fb2574849",
+  "generatedAt": "2026-12-28T06:39:51.992858Z",
+  "sourceInputCommit": "9c817facc5942575d359ff7358456cb4b86a3544",
   "sourceFileHashes": {
     "data/categories.json": "41b46e91bcbdfef69a4471b6fbdd3af84d6a1aa3ad01e1c09f57d9c20f89620c",
     "data/registry.csv": "b50012137659cb3493d275c3c1ac7a8c4e4d1b63f026674c3463a7620b963d92",
@@ -37,13 +37,13 @@
     "credit-spreads-hy": "12fb1c9d2acb3effde6dc7570b0a2721dc4f9e839b88a4173ffff78a18e6920c",
     "credit-spreads-ig": "85a68bb4da1e69f607068a8ae9dadb25ed52ab1a4be965b6f2f415c618e2ca38",
     "discount-window": "b4e69e618777367ec9234d3c2b62e47fd62282ecd7219b5cdc6f2405fa916584",
-    "dollar-index": "e5b1538c5ab90c0ab7deae951e392d6347d79afd3ffaaab02d731af4d6e833fa",
+    "dollar-index": "662520f6264a8cd67d6ef3f66e8c7671ccf97ce0e460c169120acb972032ee1a",
     "effr": "aae35b64ef88cde01bf7f70887721fae238083e797d0fa8ef9e0930fae3b8c3a",
     "fed-assets": "b573fc150a85bfdb8e62dd7f28ee7c9508df21e2f16af83683537cee52014e8a",
     "fed-repo": "d7ea50ce32d6960f81d9722b3fbe5def11f8cf1b2fcea753b4d14f0408ae493f",
     "fima-repo": "455e18d7b24ae026c21c30377eb781375f7d5eadcfd19f1534a6d5e45ba86ef4",
     "lending-standards": "226bce049a52e917c76ac945a399ef8004b2babd623e03f6a316a1a0f5fdfaa4",
-    "move": "1f879a6fe51d70296f9686533507f86a1c7bf004603f1a2afc979db272f7c417",
+    "move": "156e788d6d2ff2e0b188426edad63351bc99b98953aab9ed818bfe56b04adf3f",
     "reserve-balances": "0a4a8ee9bca3b1514722bc685f3eee86d48f6c5c0d7b32605ee12dde1a1f1e6b",
     "reverse-repo": "aba44511eee6cdce87c2e6be4087c0fa38a33dc55d11d98cf944fad65072c607",
     "sofr": "18a6695c0106b628933a32617466fcf729ff283df652c86dbb1db53a486ec105",
@@ -36233,6 +36233,26 @@
       {
         "date": "2026-12-18",
         "value": 106.4447
+      },
+      {
+        "date": "2026-12-21",
+        "value": 106.179
+      },
+      {
+        "date": "2026-12-22",
+        "value": 106.131
+      },
+      {
+        "date": "2026-12-23",
+        "value": 106.3305
+      },
+      {
+        "date": "2026-12-24",
+        "value": 106.1144
+      },
+      {
+        "date": "2026-12-25",
+        "value": 106.1201
       }
     ],
     "effr": [
@@ -96721,6 +96741,26 @@
       {
         "date": "2026-12-18",
         "value": 87.04
+      },
+      {
+        "date": "2026-12-21",
+        "value": 86.93
+      },
+      {
+        "date": "2026-12-22",
+        "value": 86.89
+      },
+      {
+        "date": "2026-12-23",
+        "value": 85.05
+      },
+      {
+        "date": "2026-12-24",
+        "value": 82.73
+      },
+      {
+        "date": "2026-12-25",
+        "value": null
       }
     ],
     "reserve-balances": [
@@ -179617,7 +179657,7 @@
       "sourceUnit": "none",
       "normalizedUnit": "none",
       "sourceReference": "data/sources/wind/Wind-data.xlsx; sheet market; column USDX",
-      "sourceHash": "e5b1538c5ab90c0ab7deae951e392d6347d79afd3ffaaab02d731af4d6e833fa",
+      "sourceHash": "662520f6264a8cd67d6ef3f66e8c7671ccf97ce0e460c169120acb972032ee1a",
       "requestParameters": {},
       "transformation": "lin"
     },
@@ -179727,7 +179767,7 @@
       "sourceUnit": "none",
       "normalizedUnit": "none",
       "sourceReference": "data/sources/wind/Wind-data.xlsx; sheet market; column MOVE",
-      "sourceHash": "1f879a6fe51d70296f9686533507f86a1c7bf004603f1a2afc979db272f7c417",
+      "sourceHash": "156e788d6d2ff2e0b188426edad63351bc99b98953aab9ed818bfe56b04adf3f",
       "requestParameters": {},
       "transformation": "lin"
     },
@@ -179990,7 +180030,7 @@
     },
     "dollar-index": {
       "status": "imported",
-      "latestObservationDate": "2026-12-18",
+      "latestObservationDate": "2026-12-25",
       "lastAttempt": null,
       "lastSuccessfulCheck": null,
       "lastDataChange": null
@@ -180032,7 +180072,7 @@
     },
     "move": {
       "status": "imported",
-      "latestObservationDate": "2026-12-18",
+      "latestObservationDate": "2026-12-25",
       "lastAttempt": null,
       "lastSuccessfulCheck": null,
       "lastDataChange": null
@@ -180122,9 +180162,9 @@
       "lastDataChange": null
     }
   },
-  "revisionBaselineSnapshotId": "production-53a22cafcf3cf6875a63723260ca40f727f46b20beb2aeda1ca253a35b7a518c",
+  "revisionBaselineSnapshotId": "production-b295ab39420cc339432cc8215f9f7f058ea13751ec1aa114adbe6cf00a4d56d3",
   "revisionSummary": {
-    "added": 0,
+    "added": 10,
     "revised": 0,
     "removed": 0
   },
@@ -180382,5 +180422,5 @@
       }
     }
   },
-  "snapshotId": "production-b295ab39420cc339432cc8215f9f7f058ea13751ec1aa114adbe6cf00a4d56d3"
+  "snapshotId": "production-78ff5e99b838c1d53ef835ae4593f994e6584a17bdae0b6c69d558c897ca773d"
 }
