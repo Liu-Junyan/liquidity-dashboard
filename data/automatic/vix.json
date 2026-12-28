@@ -17709,6 +17709,22 @@
     {
       "date": "2026-12-17",
       "value": 20.38
+    },
+    {
+      "date": "2026-12-18",
+      "value": 17.39
+    },
+    {
+      "date": "2026-12-21",
+      "value": 17.0
+    },
+    {
+      "date": "2026-12-22",
+      "value": 17.35
+    },
+    {
+      "date": "2026-12-23",
+      "value": 15.68
     }
   ],
   "metadata": {
@@ -17717,7 +17733,7 @@
     "frequency_short": "D",
     "seasonal_adjustment_short": "NSA",
     "observation_start": "1990-01-02",
-    "observation_end": "2026-12-17"
+    "observation_end": "2026-12-23"
   },
   "requestParameters": {
     "series_id": "VIXCLS",
@@ -17729,7 +17745,7 @@
     "limit": 100000,
     "offset": 0
   },
-  "sourceHash": "743886594baa9793a11ec7e1e1de989ed773ebd3dd67150909ef2a063f3a75de",
+  "sourceHash": "e6012747a347ec0df586ec24b022d34bcb414cc2aabefea50ec615f3c771b9d7",
   "revisionSummary": {
     "added": 0,
     "removed": 0,
@@ -17738,14 +17754,14 @@
   "error": null,
   "outcome": {
     "status": "unchanged",
-    "latestObservationDate": "2026-12-17",
-    "lastAttempt": "2026-12-20T13:21:09.611302Z",
-    "lastSuccessfulCheck": "2026-12-20T13:21:09.611302Z",
-    "lastDataChange": "2026-12-19T13:15:19.723678Z"
+    "latestObservationDate": "2026-12-23",
+    "lastAttempt": "2026-12-27T14:36:04.659102Z",
+    "lastSuccessfulCheck": "2026-12-27T14:36:04.659102Z",
+    "lastDataChange": "2026-12-24T14:52:03.926179Z"
   },
   "freshness": {
-    "latestNumericDate": "2026-12-17",
-    "ageDays": 3,
+    "latestNumericDate": "2026-12-23",
+    "ageDays": 4,
     "maxAgeDays": 7,
     "status": "current"
   }
