@@ -3549,6 +3549,10 @@
     {
       "date": "2026-12-16",
       "value": 6749679.0
+    },
+    {
+      "date": "2026-12-23",
+      "value": 6758063.0
     }
   ],
   "metadata": {
@@ -3557,7 +3561,7 @@
     "frequency_short": "W",
     "seasonal_adjustment_short": "NSA",
     "observation_start": "2002-12-18",
-    "observation_end": "2026-12-16"
+    "observation_end": "2026-12-23"
   },
   "requestParameters": {
     "series_id": "WALCL",
@@ -3569,23 +3573,23 @@
     "limit": 100000,
     "offset": 0
   },
-  "sourceHash": "4b6aa5d1fdbe0651e1f8bd12d7787863ef8f572c02a31e0a074405d824d3b95c",
+  "sourceHash": "0b871a0e2fadd5c6fdd2807ed502299fa66ac0550d004a4754564a71ecba0998",
   "revisionSummary": {
-    "added": 0,
+    "added": 1,
     "removed": 0,
     "revised": 0
   },
   "error": null,
   "outcome": {
-    "status": "unchanged",
-    "latestObservationDate": "2026-12-16",
-    "lastAttempt": "2026-12-28T17:51:21.135740Z",
-    "lastSuccessfulCheck": "2026-12-28T17:51:21.135740Z",
-    "lastDataChange": "2026-12-18T13:54:25.603011Z"
+    "status": "updated",
+    "latestObservationDate": "2026-12-23",
+    "lastAttempt": "2026-12-29T15:48:03.203650Z",
+    "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
+    "lastDataChange": "2026-12-29T15:48:03.203650Z"
   },
   "freshness": {
-    "latestNumericDate": "2026-12-16",
-    "ageDays": 12,
+    "latestNumericDate": "2026-12-23",
+    "ageDays": 6,
     "maxAgeDays": 14,
     "status": "current"
   }

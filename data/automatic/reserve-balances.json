@@ -3549,6 +3549,10 @@
     {
       "date": "2026-12-16",
       "value": 2919473.0
+    },
+    {
+      "date": "2026-12-23",
+      "value": 3006153.0
     }
   ],
   "metadata": {
@@ -3557,7 +3561,7 @@
     "frequency_short": "W",
     "seasonal_adjustment_short": "NSA",
     "observation_start": "2002-12-18",
-    "observation_end": "2026-12-16"
+    "observation_end": "2026-12-23"
   },
   "requestParameters": {
     "series_id": "WRBWFRBL",
@@ -3569,23 +3573,23 @@
     "limit": 100000,
     "offset": 0
   },
-  "sourceHash": "2d56ee12b6edd6db57c037a0ddc094d4982974362a590effbfa37e3d6f64021c",
+  "sourceHash": "abb6791b7d808e7a87c5498dce8de4f3ccc8f17504afc123bf7c1d736b66e056",
   "revisionSummary": {
-    "added": 0,
+    "added": 1,
     "removed": 0,
     "revised": 0
   },
   "error": null,
   "outcome": {
-    "status": "unchanged",
-    "latestObservationDate": "2026-12-16",
-    "lastAttempt": "2026-12-28T17:51:21.135740Z",
-    "lastSuccessfulCheck": "2026-12-28T17:51:21.135740Z",
-    "lastDataChange": "2026-12-18T13:54:25.603011Z"
+    "status": "updated",
+    "latestObservationDate": "2026-12-23",
+    "lastAttempt": "2026-12-29T15:48:03.203650Z",
+    "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
+    "lastDataChange": "2026-12-29T15:48:03.203650Z"
   },
   "freshness": {
-    "latestNumericDate": "2026-12-16",
-    "ageDays": 12,
+    "latestNumericDate": "2026-12-23",
+    "ageDays": 6,
     "maxAgeDays": 14,
     "status": "current"
   }

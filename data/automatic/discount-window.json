@@ -3549,6 +3549,10 @@
     {
       "date": "2026-12-16",
       "value": 8921.0
+    },
+    {
+      "date": "2026-12-23",
+      "value": 10253.0
     }
   ],
   "metadata": {
@@ -3557,7 +3561,7 @@
     "frequency_short": "W",
     "seasonal_adjustment_short": "NSA",
     "observation_start": "2002-12-18",
-    "observation_end": "2026-12-16"
+    "observation_end": "2026-12-23"
   },
   "requestParameters": {
     "series_id": "WLCFLPCL",
@@ -3569,23 +3573,23 @@
     "limit": 100000,
     "offset": 0
   },
-  "sourceHash": "b4e69e618777367ec9234d3c2b62e47fd62282ecd7219b5cdc6f2405fa916584",
+  "sourceHash": "e0fee0645472da48e02b7417c083ac22a904cdb3c5b25bd76779cb29fea4a75b",
   "revisionSummary": {
-    "added": 0,
+    "added": 1,
     "removed": 0,
     "revised": 0
   },
   "error": null,
   "outcome": {
-    "status": "unchanged",
-    "latestObservationDate": "2026-12-16",
-    "lastAttempt": "2026-12-28T17:51:21.135740Z",
-    "lastSuccessfulCheck": "2026-12-28T17:51:21.135740Z",
-    "lastDataChange": "2026-12-18T13:54:25.603011Z"
+    "status": "updated",
+    "latestObservationDate": "2026-12-23",
+    "lastAttempt": "2026-12-29T15:48:03.203650Z",
+    "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
+    "lastDataChange": "2026-12-29T15:48:03.203650Z"
   },
   "freshness": {
-    "latestNumericDate": "2026-12-16",
-    "ageDays": 12,
+    "latestNumericDate": "2026-12-23",
+    "ageDays": 6,
     "maxAgeDays": 14,
     "status": "current"
   }

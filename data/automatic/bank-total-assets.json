@@ -3504,47 +3504,51 @@
     },
     {
       "date": "2026-09-30",
-      "value": 26032.3551
+      "value": 26032.247
     },
     {
       "date": "2026-10-07",
-      "value": 26106.1535
+      "value": 26106.1355
     },
     {
       "date": "2026-10-14",
-      "value": 26142.4526
+      "value": 26142.5647
     },
     {
       "date": "2026-10-21",
-      "value": 26098.8573
+      "value": 26099.1437
     },
     {
       "date": "2026-10-28",
-      "value": 26095.1606
+      "value": 26095.6434
     },
     {
       "date": "2026-11-04",
-      "value": 26185.3395
+      "value": 26185.9795
     },
     {
       "date": "2026-11-11",
-      "value": 26159.6606
+      "value": 26160.1568
     },
     {
       "date": "2026-11-18",
-      "value": 26256.0546
+      "value": 26256.3896
     },
     {
       "date": "2026-11-25",
-      "value": 26260.9988
+      "value": 26261.2855
     },
     {
       "date": "2026-12-02",
-      "value": 26296.9621
+      "value": 26297.0968
     },
     {
       "date": "2026-12-09",
-      "value": 26406.2088
+      "value": 26407.2701
+    },
+    {
+      "date": "2026-12-16",
+      "value": 26351.8536
     }
   ],
   "metadata": {
@@ -3553,7 +3557,7 @@
     "frequency_short": "W",
     "seasonal_adjustment_short": "SA",
     "observation_start": "1973-01-03",
-    "observation_end": "2026-12-09"
+    "observation_end": "2026-12-16"
   },
   "requestParameters": {
     "series_id": "TLAACBW027SBOG",
@@ -3565,23 +3569,23 @@
     "limit": 100000,
     "offset": 0
   },
-  "sourceHash": "dcc4101cdb898f85178fb24881671a07201b96202daba0231575961e30275844",
+  "sourceHash": "f679ee3497dd2b81aa1cc9b396407e0239cf29bf1b45812ed1a9ad52e3c793a8",
   "revisionSummary": {
-    "added": 0,
+    "added": 1,
     "removed": 0,
-    "revised": 0
+    "revised": 11
   },
   "error": null,
   "outcome": {
-    "status": "unchanged",
-    "latestObservationDate": "2026-12-09",
-    "lastAttempt": "2026-12-28T17:51:21.135740Z",
-    "lastSuccessfulCheck": "2026-12-28T17:51:21.135740Z",
-    "lastDataChange": "2026-12-19T13:15:19.723678Z"
+    "status": "updated",
+    "latestObservationDate": "2026-12-16",
+    "lastAttempt": "2026-12-29T15:48:03.203650Z",
+    "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
+    "lastDataChange": "2026-12-29T15:48:03.203650Z"
   },
   "freshness": {
-    "latestNumericDate": "2026-12-09",
-    "ageDays": 19,
+    "latestNumericDate": "2026-12-16",
+    "ageDays": 13,
     "maxAgeDays": 21,
     "status": "current"
   }

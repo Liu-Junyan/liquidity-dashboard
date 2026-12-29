@@ -17721,6 +17721,14 @@
     {
       "date": "2026-12-22",
       "value": 0.0
+    },
+    {
+      "date": "2026-12-23",
+      "value": 0.01
+    },
+    {
+      "date": "2026-12-24",
+      "value": 0.01
     }
   ],
   "metadata": {
@@ -17729,7 +17737,7 @@
     "frequency_short": "D",
     "seasonal_adjustment_short": "NSA",
     "observation_start": "1962-01-02",
-    "observation_end": "2026-12-22"
+    "observation_end": "2026-12-24"
   },
   "requestParameters": {
     "series_id": "DGS10",
@@ -17741,23 +17749,23 @@
     "limit": 100000,
     "offset": 0
   },
-  "sourceHash": "0d99171cfc724a18002bb436b44915c2e11eea42b835d7497dcf2f933539e45b",
+  "sourceHash": "47f5b1cbe7ff1118a336717e89432b3f6d76d8e576627ca61acad4a730f73e89",
   "revisionSummary": {
-    "added": 0,
+    "added": 2,
     "removed": 0,
     "revised": 0
   },
   "error": null,
   "outcome": {
-    "status": "unchanged",
-    "latestObservationDate": "2026-12-22",
-    "lastAttempt": "2026-12-28T17:51:21.135740Z",
-    "lastSuccessfulCheck": "2026-12-28T17:51:21.135740Z",
-    "lastDataChange": "2026-12-24T14:52:03.926179Z"
+    "status": "updated",
+    "latestObservationDate": "2026-12-24",
+    "lastAttempt": "2026-12-29T15:48:03.203650Z",
+    "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
+    "lastDataChange": "2026-12-29T15:48:03.203650Z"
   },
   "freshness": {
-    "latestNumericDate": "2026-12-22",
-    "ageDays": 6,
+    "latestNumericDate": "2026-12-24",
+    "ageDays": 5,
     "maxAgeDays": 7,
     "status": "current"
   }
