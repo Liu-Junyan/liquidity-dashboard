@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T15:48:15.995811Z",
-  "sourceInputCommit": "e171b2e9b20b58dd38988f0c942ee16a990dee0f",
+  "generatedAt": "2026-12-30T15:13:06.462883Z",
+  "sourceInputCommit": "102dcb20297c040b222ef4700ab9f1c4e6bcfd45",
   "sourceFileHashes": {
     "data/categories.json": "41b46e91bcbdfef69a4471b6fbdd3af84d6a1aa3ad01e1c09f57d9c20f89620c",
     "data/registry.csv": "b50012137659cb3493d275c3c1ac7a8c4e4d1b63f026674c3463a7620b963d92",
@@ -34,25 +34,25 @@
     "bank-total-assets": "f679ee3497dd2b81aa1cc9b396407e0239cf29bf1b45812ed1a9ad52e3c793a8",
     "bond-issuance": "cc7c53570d67c32de1d4de82dd7d24d26fb606f80e881c96e716c1b0be7d85ee",
     "corporate-bond-issuance": "8193b4e43033a9ad7da2a426a8e09116065aba4f6588fa8217f5548571810e65",
-    "credit-spreads-hy": "b5a1d224cf1bb2de3712731a0fb1cb086f7ea690f9458830464ed7fdedc4e63f",
-    "credit-spreads-ig": "69e12aa3fbd661cf16d17ba545160df88ca14d07e6fa5aad5e497da20f0385cf",
+    "credit-spreads-hy": "3d97641eafac196b03d4d62e339d7531d5f7446d40ea5211484bd56e8183ee42",
+    "credit-spreads-ig": "44af6031371037a6236b7ea8aabb81ad6ad6e7dd1d6aaa52c736b465173c381b",
     "discount-window": "e0fee0645472da48e02b7417c083ac22a904cdb3c5b25bd76779cb29fea4a75b",
     "dollar-index": "662520f6264a8cd67d6ef3f66e8c7671ccf97ce0e460c169120acb972032ee1a",
-    "effr": "f53f9027ca929bd67ae0ab439a7c0da33846f5ff81f605721901203fd0de8ba0",
+    "effr": "51792170f0109e11c94086c7e9e79cf3c5c665733d0b942cc93a9256c16f5f50",
     "fed-assets": "a6bde9712ea0f675a3653526550666664934113f0491ab7f082ac9d6635d188a",
-    "fed-repo": "2a1d749c5d876e97f83c421f50295f575d2a1ddf30471fa2a21e27b130f4f773",
+    "fed-repo": "5744915300f84f0b25c3fe9872d5b8cb7a2a16657ca13b3616ce87fbf96b990f",
     "fima-repo": "e69d6bdf893b9644fe4cda217a716871499daf4d9dcd813e4190f044e546f3f9",
     "lending-standards": "226bce049a52e917c76ac945a399ef8004b2babd623e03f6a316a1a0f5fdfaa4",
     "move": "156e788d6d2ff2e0b188426edad63351bc99b98953aab9ed818bfe56b04adf3f",
     "reserve-balances": "12f00110a1b5c6858817caa9df1d6d86454e8d4f987bf216344d8ac8049317e1",
-    "reverse-repo": "8bcadcfacfa9a8815ae627af921034b8d004693bbfaa619f2577c0110a830a02",
-    "sofr": "e2ecd2c35559e3fd40815581922d2d3ae5791a15d4671f93ac5c0c852a47403e",
-    "sofr99": "59924db28c1c82d5a7040a00cfbde8b08e451de6273ed0a64fa9a8b73b0ae3bc",
+    "reverse-repo": "487b2eb79520cb8e65297f1dd893045e8e0935eabdccc2a33f3a1454f9db0d85",
+    "sofr": "0cd0d6ac8906997424394bdaa6ca1fbeced11a3b8ac78eb8fd54e2eaee6089ab",
+    "sofr99": "ddd83f9232627d3a48dc5266b23fd0fa647a7c6764a4a4b64caff42c677cc460",
     "swap-line": "6b262c744e0cd3b952a7b59c3c24f5a51b5576d3fc3097b7dc8d13a065dcb652",
     "treasury-account": "1a4f0e469de89c3e0e406e5511d0e33ed5332456e00ae266c43411f637803453",
     "treasury-bond-issuance": "02bd2eabdc4d3f3085298288ddf56707897690339495fb934107868b8641e033",
-    "treasury-yield-chg": "86afa0fed9169386ab1556224ada71263ed92904adf92df2bcfc46b825f39bd0",
-    "vix": "f87f5a9e37d3a091777a7ce156fca83c99626b3aa929c2337bbf638cb62c4e0d"
+    "treasury-yield-chg": "5633d746936009f290f9edaefdffca586b46c7a4d929a63580cf144bdcb00eeb",
+    "vix": "694805e35a14a5408ba8707c2252405b02393824a3699ad52b6a4f44c0a62f88"
   },
   "normalizedInputs": {
     "bank-loans": [
@@ -8673,10 +8673,6 @@
     ],
     "credit-spreads-hy": [
       {
-        "date": "2023-12-29",
-        "value": 3.34
-      },
-      {
         "date": "2023-12-31",
         "value": 3.39
       },
@@ -11835,13 +11831,17 @@
       {
         "date": "2026-12-24",
         "value": 3.53
+      },
+      {
+        "date": "2026-12-28",
+        "value": 3.52
+      },
+      {
+        "date": "2026-12-29",
+        "value": 3.51
       }
     ],
     "credit-spreads-ig": [
-      {
-        "date": "2023-12-29",
-        "value": 1.04
-      },
       {
         "date": "2023-12-31",
         "value": 1.04
@@ -15000,6 +15000,14 @@
       },
       {
         "date": "2026-12-24",
+        "value": 0.96
+      },
+      {
+        "date": "2026-12-28",
+        "value": 0.96
+      },
+      {
+        "date": "2026-12-29",
         "value": 0.96
       }
     ],
@@ -53987,6 +53995,10 @@
       {
         "date": "2026-12-28",
         "value": 4.14
+      },
+      {
+        "date": "2026-12-29",
+        "value": 4.14
       }
     ],
     "fed-assets": [
@@ -75262,6 +75274,10 @@
       },
       {
         "date": "2026-12-28",
+        "value": 0.0
+      },
+      {
+        "date": "2026-12-29",
         "value": 0.0
       }
     ],
@@ -118069,6 +118085,10 @@
       {
         "date": "2026-12-28",
         "value": 0.85
+      },
+      {
+        "date": "2026-12-29",
+        "value": 0.725
       }
     ],
     "sofr": [
@@ -127191,6 +127211,10 @@
       {
         "date": "2026-12-28",
         "value": 4.22
+      },
+      {
+        "date": "2026-12-29",
+        "value": 4.21
       }
     ],
     "sofr99": [
@@ -136312,6 +136336,10 @@
       },
       {
         "date": "2026-12-28",
+        "value": 4.3
+      },
+      {
+        "date": "2026-12-29",
         "value": 4.3
       }
     ],
@@ -161893,6 +161921,14 @@
       {
         "date": "2026-12-24",
         "value": 1.0
+      },
+      {
+        "date": "2026-12-25",
+        "value": null
+      },
+      {
+        "date": "2026-12-28",
+        "value": null
       }
     ],
     "vix": [
@@ -179619,6 +179655,10 @@
       {
         "date": "2026-12-28",
         "value": 15.43
+      },
+      {
+        "date": "2026-12-29",
+        "value": 15.55
       }
     ]
   },
@@ -179689,7 +179729,7 @@
       "sourceUnit": "%",
       "normalizedUnit": "%",
       "sourceReference": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "sourceHash": "b5a1d224cf1bb2de3712731a0fb1cb086f7ea690f9458830464ed7fdedc4e63f",
+      "sourceHash": "3d97641eafac196b03d4d62e339d7531d5f7446d40ea5211484bd56e8183ee42",
       "providerUnits": "Percent",
       "requestParameters": {
         "series_id": "BAMLH0A0HYM2",
@@ -179709,7 +179749,7 @@
       "sourceUnit": "%",
       "normalizedUnit": "%",
       "sourceReference": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-      "sourceHash": "69e12aa3fbd661cf16d17ba545160df88ca14d07e6fa5aad5e497da20f0385cf",
+      "sourceHash": "44af6031371037a6236b7ea8aabb81ad6ad6e7dd1d6aaa52c736b465173c381b",
       "providerUnits": "Percent",
       "requestParameters": {
         "series_id": "BAMLC0A0CM",
@@ -179759,7 +179799,7 @@
       "sourceUnit": "%",
       "normalizedUnit": "%",
       "sourceReference": "https://fred.stlouisfed.org/series/EFFR",
-      "sourceHash": "f53f9027ca929bd67ae0ab439a7c0da33846f5ff81f605721901203fd0de8ba0",
+      "sourceHash": "51792170f0109e11c94086c7e9e79cf3c5c665733d0b942cc93a9256c16f5f50",
       "providerUnits": "Percent",
       "requestParameters": {
         "series_id": "EFFR",
@@ -179799,7 +179839,7 @@
       "sourceUnit": "Billions",
       "normalizedUnit": "Billions",
       "sourceReference": "https://fred.stlouisfed.org/series/RPONTTLD",
-      "sourceHash": "2a1d749c5d876e97f83c421f50295f575d2a1ddf30471fa2a21e27b130f4f773",
+      "sourceHash": "5744915300f84f0b25c3fe9872d5b8cb7a2a16657ca13b3616ce87fbf96b990f",
       "providerUnits": "Billions of US Dollars",
       "requestParameters": {
         "series_id": "RPONTTLD",
@@ -179889,7 +179929,7 @@
       "sourceUnit": "Billions",
       "normalizedUnit": "Billions",
       "sourceReference": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "sourceHash": "8bcadcfacfa9a8815ae627af921034b8d004693bbfaa619f2577c0110a830a02",
+      "sourceHash": "487b2eb79520cb8e65297f1dd893045e8e0935eabdccc2a33f3a1454f9db0d85",
       "providerUnits": "Billions of US Dollars",
       "requestParameters": {
         "series_id": "RRPONTSYD",
@@ -179909,7 +179949,7 @@
       "sourceUnit": "%",
       "normalizedUnit": "%",
       "sourceReference": "https://fred.stlouisfed.org/series/SOFR",
-      "sourceHash": "e2ecd2c35559e3fd40815581922d2d3ae5791a15d4671f93ac5c0c852a47403e",
+      "sourceHash": "0cd0d6ac8906997424394bdaa6ca1fbeced11a3b8ac78eb8fd54e2eaee6089ab",
       "providerUnits": "Percent",
       "requestParameters": {
         "series_id": "SOFR",
@@ -179929,7 +179969,7 @@
       "sourceUnit": "%",
       "normalizedUnit": "%",
       "sourceReference": "https://fred.stlouisfed.org/series/SOFR99",
-      "sourceHash": "59924db28c1c82d5a7040a00cfbde8b08e451de6273ed0a64fa9a8b73b0ae3bc",
+      "sourceHash": "ddd83f9232627d3a48dc5266b23fd0fa647a7c6764a4a4b64caff42c677cc460",
       "providerUnits": "Percent",
       "requestParameters": {
         "series_id": "SOFR99",
@@ -179999,7 +180039,7 @@
       "sourceUnit": "%",
       "normalizedUnit": "bp",
       "sourceReference": "https://fred.stlouisfed.org/series/DGS10",
-      "sourceHash": "47f5b1cbe7ff1118a336717e89432b3f6d76d8e576627ca61acad4a730f73e89",
+      "sourceHash": "a2d28c31e2f2b01e60deaac81b1069a92b263a603f8909de92a8c2d960aa76e5",
       "providerUnits": "Percent",
       "requestParameters": {
         "series_id": "DGS10",
@@ -180019,7 +180059,7 @@
       "sourceUnit": "none",
       "normalizedUnit": "none",
       "sourceReference": "https://fred.stlouisfed.org/series/VIXCLS",
-      "sourceHash": "f87f5a9e37d3a091777a7ce156fca83c99626b3aa929c2337bbf638cb62c4e0d",
+      "sourceHash": "694805e35a14a5408ba8707c2252405b02393824a3699ad52b6a4f44c0a62f88",
       "providerUnits": "Index",
       "requestParameters": {
         "series_id": "VIXCLS",
@@ -180051,8 +180091,8 @@
       "sourceUnit": "%",
       "normalizedUnit": "bp",
       "inputHashes": {
-        "sofr": "e2ecd2c35559e3fd40815581922d2d3ae5791a15d4671f93ac5c0c852a47403e",
-        "effr": "f53f9027ca929bd67ae0ab439a7c0da33846f5ff81f605721901203fd0de8ba0"
+        "sofr": "0cd0d6ac8906997424394bdaa6ca1fbeced11a3b8ac78eb8fd54e2eaee6089ab",
+        "effr": "51792170f0109e11c94086c7e9e79cf3c5c665733d0b942cc93a9256c16f5f50"
       },
       "missingInputs": [],
       "calculation": "sofr-effr"
@@ -180063,8 +180103,8 @@
       "sourceUnit": "%",
       "normalizedUnit": "bp",
       "inputHashes": {
-        "sofr99": "59924db28c1c82d5a7040a00cfbde8b08e451de6273ed0a64fa9a8b73b0ae3bc",
-        "sofr": "e2ecd2c35559e3fd40815581922d2d3ae5791a15d4671f93ac5c0c852a47403e"
+        "sofr99": "ddd83f9232627d3a48dc5266b23fd0fa647a7c6764a4a4b64caff42c677cc460",
+        "sofr": "0cd0d6ac8906997424394bdaa6ca1fbeced11a3b8ac78eb8fd54e2eaee6089ab"
       },
       "missingInputs": [],
       "calculation": "sofr99-sofr"
@@ -180072,17 +180112,17 @@
   },
   "outcomes": {
     "bank-loans": {
-      "status": "updated",
+      "status": "unchanged",
       "latestObservationDate": "2026-12-16",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
       "lastDataChange": "2026-12-29T15:48:03.203650Z"
     },
     "bank-total-assets": {
-      "status": "updated",
+      "status": "unchanged",
       "latestObservationDate": "2026-12-16",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
       "lastDataChange": "2026-12-29T15:48:03.203650Z"
     },
     "bond-issuance": {
@@ -180100,24 +180140,24 @@
       "lastDataChange": null
     },
     "credit-spreads-hy": {
-      "status": "unchanged",
-      "latestObservationDate": "2026-12-24",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
-      "lastDataChange": "2026-12-28T17:51:21.135740Z"
+      "status": "updated",
+      "latestObservationDate": "2026-12-29",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
+      "lastDataChange": "2026-12-30T15:12:53.366648Z"
     },
     "credit-spreads-ig": {
-      "status": "unchanged",
-      "latestObservationDate": "2026-12-24",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
-      "lastDataChange": "2026-12-28T17:51:21.135740Z"
+      "status": "updated",
+      "latestObservationDate": "2026-12-29",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
+      "lastDataChange": "2026-12-30T15:12:53.366648Z"
     },
     "discount-window": {
-      "status": "updated",
+      "status": "unchanged",
       "latestObservationDate": "2026-12-23",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
       "lastDataChange": "2026-12-29T15:48:03.203650Z"
     },
     "dollar-index": {
@@ -180129,37 +180169,37 @@
     },
     "effr": {
       "status": "updated",
-      "latestObservationDate": "2026-12-28",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
-      "lastDataChange": "2026-12-29T15:48:03.203650Z"
+      "latestObservationDate": "2026-12-29",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
+      "lastDataChange": "2026-12-30T15:12:53.366648Z"
     },
     "fed-assets": {
-      "status": "updated",
+      "status": "unchanged",
       "latestObservationDate": "2026-12-23",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
       "lastDataChange": "2026-12-29T15:48:03.203650Z"
     },
     "fed-repo": {
       "status": "updated",
-      "latestObservationDate": "2026-12-28",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
-      "lastDataChange": "2026-12-29T15:48:03.203650Z"
+      "latestObservationDate": "2026-12-29",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
+      "lastDataChange": "2026-12-30T15:12:53.366648Z"
     },
     "fima-repo": {
-      "status": "updated",
+      "status": "unchanged",
       "latestObservationDate": "2026-12-23",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
       "lastDataChange": "2026-12-29T15:48:03.203650Z"
     },
     "lending-standards": {
       "status": "unchanged",
       "latestObservationDate": "2026-10-01",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
       "lastDataChange": "2026-11-17T07:49:52.018793Z"
     },
     "move": {
@@ -180170,45 +180210,45 @@
       "lastDataChange": null
     },
     "reserve-balances": {
-      "status": "updated",
+      "status": "unchanged",
       "latestObservationDate": "2026-12-23",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
       "lastDataChange": "2026-12-29T15:48:03.203650Z"
     },
     "reverse-repo": {
       "status": "updated",
-      "latestObservationDate": "2026-12-28",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
-      "lastDataChange": "2026-12-29T15:48:03.203650Z"
+      "latestObservationDate": "2026-12-29",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
+      "lastDataChange": "2026-12-30T15:12:53.366648Z"
     },
     "sofr": {
       "status": "updated",
-      "latestObservationDate": "2026-12-28",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
-      "lastDataChange": "2026-12-29T15:48:03.203650Z"
+      "latestObservationDate": "2026-12-29",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
+      "lastDataChange": "2026-12-30T15:12:53.366648Z"
     },
     "sofr99": {
       "status": "updated",
-      "latestObservationDate": "2026-12-28",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
-      "lastDataChange": "2026-12-29T15:48:03.203650Z"
+      "latestObservationDate": "2026-12-29",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
+      "lastDataChange": "2026-12-30T15:12:53.366648Z"
     },
     "swap-line": {
-      "status": "updated",
+      "status": "unchanged",
       "latestObservationDate": "2026-12-23",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
       "lastDataChange": "2026-12-29T15:48:03.203650Z"
     },
     "treasury-account": {
-      "status": "updated",
+      "status": "unchanged",
       "latestObservationDate": "2026-12-23",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
       "lastDataChange": "2026-12-29T15:48:03.203650Z"
     },
     "treasury-bond-issuance": {
@@ -180220,17 +180260,17 @@
     },
     "treasury-yield-chg": {
       "status": "updated",
-      "latestObservationDate": "2026-12-24",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
-      "lastDataChange": "2026-12-29T15:48:03.203650Z"
+      "latestObservationDate": "2026-12-28",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
+      "lastDataChange": "2026-12-30T15:12:53.366648Z"
     },
     "vix": {
       "status": "updated",
-      "latestObservationDate": "2026-12-28",
-      "lastAttempt": "2026-12-29T15:48:03.203650Z",
-      "lastSuccessfulCheck": "2026-12-29T15:48:03.203650Z",
-      "lastDataChange": "2026-12-29T15:48:03.203650Z"
+      "latestObservationDate": "2026-12-29",
+      "lastAttempt": "2026-12-30T15:12:53.366648Z",
+      "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
+      "lastDataChange": "2026-12-30T15:12:53.366648Z"
     },
     "reserve-assets-ratio": {
       "status": "derived",
@@ -180241,60 +180281,32 @@
     },
     "sofr-effr-spread": {
       "status": "derived",
-      "latestObservationDate": "2026-12-28",
+      "latestObservationDate": "2026-12-29",
       "lastAttempt": null,
       "lastSuccessfulCheck": null,
       "lastDataChange": null
     },
     "sofr-tail-spread": {
       "status": "derived",
-      "latestObservationDate": "2026-12-28",
+      "latestObservationDate": "2026-12-29",
       "lastAttempt": null,
       "lastSuccessfulCheck": null,
       "lastDataChange": null
     }
   },
-  "revisionBaselineSnapshotId": "production-e321b12db4f3285d6fc49fc6905763000bb30d2a56a02e4416ce65bf25f1de7b",
+  "revisionBaselineSnapshotId": "production-13bd49575026c787ac8b11aa14f2ca8fef043ba993d2d4069db0658b5d581c41",
   "revisionSummary": {
-    "added": 21,
-    "revised": 22,
-    "removed": 0
+    "added": 12,
+    "revised": 0,
+    "removed": 2
   },
   "diagnostics": {
     "bank-loans": {
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-16",
-        "ageDays": 13,
+        "ageDays": 14,
         "maxAgeDays": 21,
-        "status": "current"
-      },
-      "revisionSummary": {
-        "added": 1,
-        "removed": 0,
-        "revised": 11
-      }
-    },
-    "bank-total-assets": {
-      "error": null,
-      "freshness": {
-        "latestNumericDate": "2026-12-16",
-        "ageDays": 13,
-        "maxAgeDays": 21,
-        "status": "current"
-      },
-      "revisionSummary": {
-        "added": 1,
-        "removed": 0,
-        "revised": 11
-      }
-    },
-    "credit-spreads-hy": {
-      "error": null,
-      "freshness": {
-        "latestNumericDate": "2026-12-24",
-        "ageDays": 5,
-        "maxAgeDays": 7,
         "status": "current"
       },
       "revisionSummary": {
@@ -180303,17 +180315,45 @@
         "revised": 0
       }
     },
-    "credit-spreads-ig": {
+    "bank-total-assets": {
       "error": null,
       "freshness": {
-        "latestNumericDate": "2026-12-24",
-        "ageDays": 5,
-        "maxAgeDays": 7,
+        "latestNumericDate": "2026-12-16",
+        "ageDays": 14,
+        "maxAgeDays": 21,
         "status": "current"
       },
       "revisionSummary": {
         "added": 0,
         "removed": 0,
+        "revised": 0
+      }
+    },
+    "credit-spreads-hy": {
+      "error": null,
+      "freshness": {
+        "latestNumericDate": "2026-12-29",
+        "ageDays": 1,
+        "maxAgeDays": 7,
+        "status": "current"
+      },
+      "revisionSummary": {
+        "added": 2,
+        "removed": 1,
+        "revised": 0
+      }
+    },
+    "credit-spreads-ig": {
+      "error": null,
+      "freshness": {
+        "latestNumericDate": "2026-12-29",
+        "ageDays": 1,
+        "maxAgeDays": 7,
+        "status": "current"
+      },
+      "revisionSummary": {
+        "added": 2,
+        "removed": 1,
         "revised": 0
       }
     },
@@ -180321,12 +180361,12 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-23",
-        "ageDays": 6,
+        "ageDays": 7,
         "maxAgeDays": 14,
         "status": "current"
       },
       "revisionSummary": {
-        "added": 1,
+        "added": 0,
         "removed": 0,
         "revised": 0
       }
@@ -180334,13 +180374,13 @@
     "effr": {
       "error": null,
       "freshness": {
-        "latestNumericDate": "2026-12-28",
+        "latestNumericDate": "2026-12-29",
         "ageDays": 1,
         "maxAgeDays": 7,
         "status": "current"
       },
       "revisionSummary": {
-        "added": 2,
+        "added": 1,
         "removed": 0,
         "revised": 0
       }
@@ -180349,12 +180389,12 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-23",
-        "ageDays": 6,
+        "ageDays": 7,
         "maxAgeDays": 14,
         "status": "current"
       },
       "revisionSummary": {
-        "added": 1,
+        "added": 0,
         "removed": 0,
         "revised": 0
       }
@@ -180362,13 +180402,13 @@
     "fed-repo": {
       "error": null,
       "freshness": {
-        "latestNumericDate": "2026-12-28",
+        "latestNumericDate": "2026-12-29",
         "ageDays": 1,
         "maxAgeDays": 7,
         "status": "current"
       },
       "revisionSummary": {
-        "added": 2,
+        "added": 1,
         "removed": 0,
         "revised": 0
       }
@@ -180377,12 +180417,12 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-23",
-        "ageDays": 6,
+        "ageDays": 7,
         "maxAgeDays": 14,
         "status": "current"
       },
       "revisionSummary": {
-        "added": 1,
+        "added": 0,
         "removed": 0,
         "revised": 0
       }
@@ -180391,7 +180431,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-10-01",
-        "ageDays": 89,
+        "ageDays": 90,
         "maxAgeDays": 150,
         "status": "current"
       },
@@ -180405,8 +180445,22 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-23",
-        "ageDays": 6,
+        "ageDays": 7,
         "maxAgeDays": 14,
+        "status": "current"
+      },
+      "revisionSummary": {
+        "added": 0,
+        "removed": 0,
+        "revised": 0
+      }
+    },
+    "reverse-repo": {
+      "error": null,
+      "freshness": {
+        "latestNumericDate": "2026-12-29",
+        "ageDays": 1,
+        "maxAgeDays": 7,
         "status": "current"
       },
       "revisionSummary": {
@@ -180415,30 +180469,16 @@
         "revised": 0
       }
     },
-    "reverse-repo": {
-      "error": null,
-      "freshness": {
-        "latestNumericDate": "2026-12-28",
-        "ageDays": 1,
-        "maxAgeDays": 7,
-        "status": "current"
-      },
-      "revisionSummary": {
-        "added": 2,
-        "removed": 0,
-        "revised": 0
-      }
-    },
     "sofr": {
       "error": null,
       "freshness": {
-        "latestNumericDate": "2026-12-28",
+        "latestNumericDate": "2026-12-29",
         "ageDays": 1,
         "maxAgeDays": 7,
         "status": "current"
       },
       "revisionSummary": {
-        "added": 2,
+        "added": 1,
         "removed": 0,
         "revised": 0
       }
@@ -180446,13 +180486,13 @@
     "sofr99": {
       "error": null,
       "freshness": {
-        "latestNumericDate": "2026-12-28",
+        "latestNumericDate": "2026-12-29",
         "ageDays": 1,
         "maxAgeDays": 7,
         "status": "current"
       },
       "revisionSummary": {
-        "added": 2,
+        "added": 1,
         "removed": 0,
         "revised": 0
       }
@@ -180461,12 +180501,12 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-23",
-        "ageDays": 6,
+        "ageDays": 7,
         "maxAgeDays": 14,
         "status": "current"
       },
       "revisionSummary": {
-        "added": 1,
+        "added": 0,
         "removed": 0,
         "revised": 0
       }
@@ -180475,12 +180515,12 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-23",
-        "ageDays": 6,
+        "ageDays": 7,
         "maxAgeDays": 14,
         "status": "current"
       },
       "revisionSummary": {
-        "added": 1,
+        "added": 0,
         "removed": 0,
         "revised": 0
       }
@@ -180489,7 +180529,7 @@
       "error": null,
       "freshness": {
         "latestNumericDate": "2026-12-24",
-        "ageDays": 5,
+        "ageDays": 6,
         "maxAgeDays": 7,
         "status": "current"
       },
@@ -180502,7 +180542,7 @@
     "vix": {
       "error": null,
       "freshness": {
-        "latestNumericDate": "2026-12-28",
+        "latestNumericDate": "2026-12-29",
         "ageDays": 1,
         "maxAgeDays": 7,
         "status": "current"
@@ -180514,5 +180554,5 @@
       }
     }
   },
-  "snapshotId": "production-13bd49575026c787ac8b11aa14f2ca8fef043ba993d2d4069db0658b5d581c41"
+  "snapshotId": "production-63aa1c961bb636371b7c6bc33bfdd17ef7f58aec360cb1951c2ec961ec9c5048"
 }
