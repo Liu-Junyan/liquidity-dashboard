@@ -3199,21 +3199,21 @@
   },
   "sourceHash": "44af6031371037a6236b7ea8aabb81ad6ad6e7dd1d6aaa52c736b465173c381b",
   "revisionSummary": {
-    "added": 2,
-    "removed": 1,
-    "revised": 0
+    "added": 0,
+    "revised": 0,
+    "removed": 0
   },
-  "error": null,
+  "error": "FRED history does not match requested/metadata bounds; retry full refresh",
   "outcome": {
-    "status": "updated",
+    "status": "retained",
     "latestObservationDate": "2026-12-29",
-    "lastAttempt": "2026-12-30T15:12:53.366648Z",
+    "lastAttempt": "2026-12-31T15:18:24.171459Z",
     "lastSuccessfulCheck": "2026-12-30T15:12:53.366648Z",
     "lastDataChange": "2026-12-30T15:12:53.366648Z"
   },
   "freshness": {
     "latestNumericDate": "2026-12-29",
-    "ageDays": 1,
+    "ageDays": 2,
     "maxAgeDays": 7,
     "status": "current"
   }
