@@ -3553,6 +3553,10 @@
     {
       "date": "2026-12-23",
       "value": 0.0
+    },
+    {
+      "date": "2026-12-30",
+      "value": 0.0
     }
   ],
   "metadata": {
@@ -3561,7 +3565,7 @@
     "frequency_short": "W",
     "seasonal_adjustment_short": "NSA",
     "observation_start": "2002-12-18",
-    "observation_end": "2026-12-23"
+    "observation_end": "2026-12-30"
   },
   "requestParameters": {
     "series_id": "H41RESPPALGTRFNWW",
@@ -3573,23 +3577,23 @@
     "limit": 100000,
     "offset": 0
   },
-  "sourceHash": "e69d6bdf893b9644fe4cda217a716871499daf4d9dcd813e4190f044e546f3f9",
+  "sourceHash": "e8d7cfa7c387ce5dc3d7fc0f0edc762dafb50963b7a9c152c295cc26252db876",
   "revisionSummary": {
-    "added": 0,
+    "added": 1,
     "removed": 0,
     "revised": 0
   },
   "error": null,
   "outcome": {
-    "status": "unchanged",
-    "latestObservationDate": "2026-12-23",
-    "lastAttempt": "2026-12-31T15:18:24.171459Z",
-    "lastSuccessfulCheck": "2026-12-31T15:18:24.171459Z",
-    "lastDataChange": "2026-12-29T15:48:03.203650Z"
+    "status": "updated",
+    "latestObservationDate": "2026-12-30",
+    "lastAttempt": "2027-01-01T15:50:27.980564Z",
+    "lastSuccessfulCheck": "2027-01-01T15:50:27.980564Z",
+    "lastDataChange": "2027-01-01T15:50:27.980564Z"
   },
   "freshness": {
-    "latestNumericDate": "2026-12-23",
-    "ageDays": 8,
+    "latestNumericDate": "2026-12-30",
+    "ageDays": 2,
     "maxAgeDays": 14,
     "status": "current"
   }

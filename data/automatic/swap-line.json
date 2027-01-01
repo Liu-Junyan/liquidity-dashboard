@@ -3553,6 +3553,10 @@
     {
       "date": "2026-12-23",
       "value": 349.0
+    },
+    {
+      "date": "2026-12-30",
+      "value": 347.0
     }
   ],
   "metadata": {
@@ -3561,7 +3565,7 @@
     "frequency_short": "W",
     "seasonal_adjustment_short": "NSA",
     "observation_start": "2002-12-18",
-    "observation_end": "2026-12-23"
+    "observation_end": "2026-12-30"
   },
   "requestParameters": {
     "series_id": "SWPT",
@@ -3573,23 +3577,23 @@
     "limit": 100000,
     "offset": 0
   },
-  "sourceHash": "6b262c744e0cd3b952a7b59c3c24f5a51b5576d3fc3097b7dc8d13a065dcb652",
+  "sourceHash": "471e2e785cdc040b945d2fb8ccd5958e58e569b7a815f24eed0bae118b266983",
   "revisionSummary": {
-    "added": 0,
+    "added": 1,
     "removed": 0,
     "revised": 0
   },
   "error": null,
   "outcome": {
-    "status": "unchanged",
-    "latestObservationDate": "2026-12-23",
-    "lastAttempt": "2026-12-31T15:18:24.171459Z",
-    "lastSuccessfulCheck": "2026-12-31T15:18:24.171459Z",
-    "lastDataChange": "2026-12-29T15:48:03.203650Z"
+    "status": "updated",
+    "latestObservationDate": "2026-12-30",
+    "lastAttempt": "2027-01-01T15:50:27.980564Z",
+    "lastSuccessfulCheck": "2027-01-01T15:50:27.980564Z",
+    "lastDataChange": "2027-01-01T15:50:27.980564Z"
   },
   "freshness": {
-    "latestNumericDate": "2026-12-23",
-    "ageDays": 8,
+    "latestNumericDate": "2026-12-30",
+    "ageDays": 2,
     "maxAgeDays": 14,
     "status": "current"
   }
